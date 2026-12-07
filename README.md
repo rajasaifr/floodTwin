@@ -1,81 +1,346 @@
-# FloodTwin
+# FloodTwin - AI-Driven Digital Twin for Flood Response Planning -
 
-FloodTwin is a research prototype for flood simulation and response planning in Nowshera, Pakistan. Module 0 provides the development environments, a FastAPI health endpoint, and a minimal React application. Module 1 selects a source-backed Nowshera focus area using historical flood polygons and geographic data. Module 2 prepares geographic inputs and inventories hydraulic-data gaps. Module 3 builds an unforced provisional SFINCS grid and verifies the solver with a separate synthetic technical test. Module 4 runs a paired artificial baseline and temporary-weir experiment. No August 2025 flood simulation has run.
+**Satellite Intelligence · Scientific Computing · Agentic AI · Decision Optimization**
 
-See [setup](docs/SETUP.md), [architecture](docs/ARCHITECTURE.md), and [roadmap](docs/ROADMAP.md). Simulated outputs must never be presented as verified forecasts.
+FloodTwin is an interdisciplinary research prototype that integrates satellite-based flood detection, physics-based hydrodynamic simulation, graph-based emergency routing, constrained resource optimization, and evidence-grounded agentic AI into a unified decision-support platform.
 
-## Module 0 status (Windows, 2026-10-19)
+Developed around the August 2025 floods in Nowshera, Pakistan, FloodTwin explores how artificial intelligence, scientific modelling, and mathematical optimization can support disaster response planning under uncertainty and incomplete information.
 
-Miniforge/Conda 26.7.2, the Python 3.11.17 `floodtwin` environment, and the separate HydroMT 0.10.1 / HydroMT-SFINCS 1.2.2 environment are installed. The official Windows SFINCS v2.4.0 executable starts and reports its version. The backend health test, React production build, and environment checker pass. See [SETUP.md](docs/SETUP.md) for commands and the limits of the Module 0 startup check.
+The platform brings together real-world geospatial data, computational models, optimization algorithms, and an interactive digital twin through which users can explore flood-related scenarios and response strategies.
 
-## Module 1 study area
+## Motivation
 
-The selected eastern Nowshera dashboard focus window is **71.938–71.992°E, 34.000–34.045°N (24.9212 km²)**. It overlaps UNOSAT's 16 and 20 August 2025 preliminary flood polygons and contains mapped roads, buildings and public facilities. The focus window is not yet a SFINCS computational domain. See [study-area comparison](docs/MODULE1_STUDY_AREA.md), [data availability](docs/MODULE1_DATA_AVAILABILITY.md), and [SFINCS feasibility](docs/MODULE1_SFINCS_FEASIBILITY.md).
+Flood response planning requires reasoning across multiple sources of information, including satellite observations, terrain characteristics, transportation networks, infrastructure exposure, and limited emergency resources.
 
-To reproduce the selection in the active `floodtwin` environment, run the commands in [Module 1 data availability](docs/MODULE1_DATA_AVAILABILITY.md#reproduce-on-windows). Small Module 1 summaries and maps can be versioned; raw OSM, UNOSAT ZIP/PDF and DEM downloads remain ignored by Git.
+FloodTwin investigates how these heterogeneous sources can be integrated into a single computational framework to support:
 
-## Module 2 geographic preparation
+- Satellite-based floodwater detection.
+- Physics-based simulation of flood dynamics and interventions.
+- Identification of potentially exposed infrastructure.
+- Flood-aware emergency route planning.
+- Optimization of limited rescue resources.
+- Evidence-grounded reasoning through an LLM-powered agent.
 
-The 2021 public Copernicus GLO-30 **DSM** covers 100% of a separate provisional 110.7507 km² computational domain. Module 2 also prepares 30 m EPSG:32642 elevation, slope and hillshade; mapped Kabul River and drainage; focus-area roads, buildings and facilities; and two dated UNOSAT flood reference layers. Six maps and machine-readable provenance are in `results/module2/` and `data/processed/module2/`. See [geographic data](docs/MODULE2_GEOGRAPHIC_DATA.md), [hydraulic inventory](docs/MODULE2_HYDRAULIC_DATA.md) and [domain feasibility](docs/MODULE2_DOMAIN_FEASIBILITY.md).
+## Key Features
 
-In the active `floodtwin` environment, run `python scripts/module2/validate.py` to check Module 2. The full cached reproduction commands are in the geographic-data report. Module 3 requires defensible continuous upstream discharge, downstream stage/datum and terrain/channel corrections; six daily FFD discharge snapshots do not provide these inputs.
+| Component | Description |
+|---|---|
+| Satellite Intelligence | Pretrained Radiance v2 deep learning model applied to real Sentinel-1 SAR imagery. |
+| Hydrodynamic Simulation | SFINCS-based physics simulation and controlled synthetic intervention experiments. |
+| Infrastructure Analysis | Geospatial identification of potentially exposed roads, buildings, and public facilities. |
+| Emergency Routing | Graph-based routing with exposure-aware penalties and exclusion policies. |
+| Rescue Optimization | Constraint programming for priority-aware resource allocation using OR-Tools CP-SAT. |
+| AI Commander | LLM-powered reasoning agent with nine specialized tools and evidence verification. |
+| Interactive Digital Twin | Map-based visualization, simulation playback, scenario comparison, and conversational analysis. |
 
-## Module 3 SFINCS setup
+## System Architecture
 
-The 60 m provisional EPSG:32642 grid has 33,015 cells, with 31,132 active. It uses the Module 2 digital surface model and uniform, uncalibrated Manning roughness. It has **no historical river forcing**. A separate artificial 240-cell SFINCS model completed a one-hour technical run with checked NetCDF output. These artificial depths are not Nowshera flood estimates. See [setup](docs/MODULE3_SFINCS_SETUP.md), [hydraulic boundaries](docs/MODULE3_HYDRAULIC_BOUNDARIES.md), [execution results](docs/MODULE3_SIMULATION_RESULTS.md), and [validation](docs/MODULE3_VALIDATION.md).
+```mermaid
+flowchart TD
+    A[Sentinel-1 SAR Imagery] --> B[Radiance v2 Flood Detection]
+    C[Terrain and Geographic Data] --> D[SFINCS Hydrodynamic Model]
+    E[OpenStreetMap Infrastructure] --> F[Infrastructure Exposure Analysis]
+    B --> F
+    F --> G[Flood-Aware Road Graph]
+    G --> H[Emergency Route Planning]
+    H --> I[CP-SAT Resource Optimization]
+    B --> J[Scientific Tool Layer]
+    D --> J
+    F --> J
+    H --> J
+    I --> J
+    J --> K[Evidence-Grounded AI Commander]
+    J --> L[FastAPI Backend]
+    K --> L
+    L --> M[React and MapLibre Digital Twin]
+```
 
-Run `conda run --no-capture-output -n floodtwin python scripts/module3/run_smoke.py` for a new synthetic test and `conda run --no-capture-output -n hydromt-sfincs python scripts/module3/validate.py` for the full Module 3 check. The API exposes an allowlisted synthetic runner under `/simulations`; the historical model is blocked from execution. A meaningful August 2025 run still requires continuous inflow, downstream stage with datum and corrected channel/structure terrain.
+Historical satellite analysis and synthetic hydrodynamic experiments are maintained as separate evidence streams to prevent artificial simulation outputs from being mistaken for real flood observations.
 
-## Module 4 synthetic barrier experiment
+## Technical Contributions
 
-SFINCS v2.4.0 completed matched one-hour baseline and finite-crest weir runs on the artificial 20 × 12 grid. The solver logged 10 snapped structure faces. Maximum depth decreased on one side and increased on the other; total flooded area at the 0.05 m test threshold remained the same. These changes are **synthetic flow redistribution**, not Nowshera flood protection. See [intervention setup](docs/MODULE4_INTERVENTIONS.md), [comparison and figures](docs/MODULE4_SIMULATION_COMPARISON.md), and [validation](docs/MODULE4_VALIDATION.md).
+### 1. Satellite-Based Flood Intelligence
 
-Run `conda run --no-capture-output -n floodtwin python scripts/module4/run_experiment.py` to create a new paired run and figures, then `conda run --no-capture-output -n floodtwin python scripts/module4/validate.py` to verify it. Local `/interventions` API endpoints accept only the allowlisted synthetic model; the Nowshera template remains blocked.
+FloodTwin processes Sentinel-1 Synthetic Aperture Radar (SAR) imagery using the pretrained Radiance v2 model to identify potential surface water.
 
-## Modules 5–6: satellite detection and exploratory exposure
+The satellite processing pipeline generates:
 
-Corrected pretrained Radiance v2 ran on real 20 August 2025 Sentinel-1 RTC imagery. It generated 10 m georeferenced model scores, a 0.25-threshold mask, polygons and five maps. Its 777,800 m² overlap with UNOSAT is descriptive; local IoU/precision/recall/F1 are blocked by missing confirmed dry reference coverage, timing differences and the RTC input-domain shift. See [satellite data](docs/MODULE5_SATELLITE_DATA.md), [model](docs/MODULE5_MODEL_AND_PREPROCESSING.md), [evaluation](docs/MODULE5_EVALUATION.md) and [results](docs/MODULE5_RESULTS.md).
+- Georeferenced model scores at 10 m resolution.
+- Threshold-based water detection masks.
+- Vectorized water polygons.
+- Spatial comparisons with UNOSAT flood reference polygons.
+- Infrastructure exposure overlays.
 
-Module 6 overlays that exploratory mask on the current OSM inventory: 0.475133 km of road centrelines directly intersect detected water and 0.626095 km are within 30 m. One of 26 mapped building footprints has a tiny 0.234 m² intersection; no mapped hospital, school or police facility intersects. These are geometric model-exposure findings, not observed damage or route safety. See [impact analysis](docs/MODULE6_IMPACT_ANALYSIS.md) and [validation](docs/MODULE6_VALIDATION.md).
+The system uses real satellite imagery acquired on 20 August 2025 over Nowshera.
 
-In the `floodtwin` environment, run `python scripts/module5/validate.py`, `python scripts/module6/run_analysis.py`, `python scripts/module6/generate_maps.py`, and `python scripts/module6/validate.py`. API routes are under `/satellite` and `/impact`. Module 7 uses the exposure inventory as an input to a separately constructed directed road graph.
+### 2. Physics-Based Hydrodynamic Modelling
 
-## Module 7 candidate emergency routing
+FloodTwin integrates SFINCS, a computational hydrodynamic solver, alongside HydroMT for model preparation.
 
-Module 7 reconstructs a directed driving graph from the existing Nowshera OSM corridor extract: 7,733 nodes, 15,882 directed edges and 481.431462 km of unique node-to-node road length across the larger corridor. It overlays the Module 5 satellite-model mask with the 30 m near threshold and compares normal, cautious-penalty and conservative-exclusion policies on that graph. Actual mapped-location experiments include a Qazi Medical Complex to DHQ Hospital candidate that changes from 3.710833 km (0.304440 km intersecting model water) to 4.352594 km (zero model-water intersection). A separate CMH-to-city-marker conservative policy has no path. These are **candidate policy routes, not verified safe roads or confirmed closures**. See [road network](docs/MODULE7_ROAD_NETWORK.md), [routing results](docs/MODULE7_ROUTING_RESULTS.md) and [validation](docs/MODULE7_VALIDATION.md).
+A provisional computational domain was constructed from terrain data, while separate synthetic experiments were executed to investigate solver behaviour and the effects of temporary barriers.
 
-Build with `conda run --no-capture-output -n floodtwin python scripts/module7/build_network.py`, run `scripts/module7/run_experiments.py` and `scripts/module7/generate_maps.py`, then verify with `scripts/module7/validate.py`. The `/routing` API serves status, network metadata, route, alternatives and comparison.
+The controlled experiments compare baseline and finite-crest weir configurations, demonstrating how interventions redistribute water depths across a computational domain.
 
-## Module 8 hypothetical rescue assignment
+Historical flood reconstruction remains dependent on additional hydraulic boundary and terrain data.
 
-Module 8 uses OR-Tools CP-SAT and the cached Module 7 road graph to assign limited **hypothetical** teams to real mapped Nowshera locations. The objective first maximizes priority-weighted abstract demand served, then minimizes estimated travel seconds. Three saved scenarios compare normal, cautious and conservative route policies with an urgency-first greedy baseline. CP-SAT proved all three saved assignments optimal under their stated constraints: weighted service **22, 22 and 8**; unmet abstract demand **2, 2 and 5** units. These are planning tokens, not people or confirmed incidents. See [model](docs/MODULE8_OPTIMIZATION_MODEL.md), [scenario results](docs/MODULE8_SCENARIOS_AND_RESULTS.md) and [validation](docs/MODULE8_VALIDATION.md).
+### 3. Exposure-Aware Emergency Routing
 
-Run `scripts/module8/build_scenarios.py`, `scripts/module8/run_experiments.py`, `scripts/module8/generate_maps.py` and `scripts/module8/validate.py` in the `floodtwin` environment. `/optimization` endpoints provide allowlisted scenarios, bounded solving, stored results and greedy comparison.
+A directed transportation graph was reconstructed from OpenStreetMap data, incorporating:
 
-## Modules 9-10 AI Commander and verification
+- 7,733 road-network nodes.
+- 15,882 directed edges.
+- Approximately 481.43 km of unique road-segment length.
 
-The Commander selects nine read-only, allowlisted tools for satellite observations, impact, synthetic SFINCS, routing and hypothetical optimization. Module 10 adds the official Gemini SDK with manual function calling; OpenAI remains an optional provider. Set `LLM_PROVIDER=gemini`, `GEMINI_MODEL=gemini-3.5-flash-lite`, and your key in the ignored `.env`. The Commander checks tool arguments and evidence, bounds tool calls, and replaces unsupported numerical prose with deterministic summaries. The API contract remains `/commander/status`, `/commander/tools`, and `/commander/chat`. See [Gemini integration](docs/MODULE10_GEMINI_INTEGRATION.md), [verification](docs/MODULE10_VERIFICATION.md), [adversarial testing](docs/MODULE10_ADVERSARIAL_TESTING.md), and [results](docs/MODULE10_RESULTS.md).
+Three routing policies were implemented:
 
-Run `python scripts/module10/smoke_test_gemini.py` for the small live check and `python scripts/module10/validate.py` for offline verification in the `floodtwin` environment. No Commander answer is an operational flood warning or dispatch instruction.
+- **Normal:** Conventional routing without flood-related penalties.
+- **Cautious:** Penalizes road segments associated with detected water or nearby exposure.
+- **Conservative:** Excludes road segments based on defined exposure criteria.
 
+This enables comparative analysis of travel efficiency and potential flood exposure.
 
+### 4. Constrained Rescue Resource Optimization
 
-## Module 11 interactive digital twin
+FloodTwin formulates rescue resource allocation as a constraint optimization problem using Google OR-Tools CP-SAT.
 
-A MapLibre-based Nowshera dashboard now connects real Sentinel-1 VV imagery, Radiance model water and score layers, UNOSAT polygons, mapped infrastructure, candidate road routes, and hypothetical rescue assignments. Synthetic SFINCS smoke and barrier runs play on a separate artificial grid with a visible non-forecast label. Gemini chat shows validated tool evidence and warnings. See the [architecture](docs/MODULE11_DASHBOARD_ARCHITECTURE.md), [user guide](docs/MODULE11_USER_GUIDE.md), [integration tests](docs/MODULE11_INTEGRATION_TESTS.md), and [known limitations](docs/MODULE11_KNOWN_LIMITATIONS.md).
+The optimization follows a hierarchical objective:
 
-Start the FastAPI backend with `python -m uvicorn backend.api.main:app --host 127.0.0.1 --port 8000` inside the `floodtwin` environment, then run `npm.cmd run dev` from `frontend` and open `http://127.0.0.1:5173/`. The exact Windows commands are in the user guide. A connected OSM basemap is useful for the demo; local overlays are served from saved project artifacts. Historical hydraulic reconstruction and local satellite accuracy scoring remain blocked by documented source gaps.
+1. Maximize priority-weighted demand served.
+2. Minimize estimated travel time.
 
-## Module 12 end-to-end evaluation
+The framework accounts for limited hypothetical resources, demand priorities, route availability, and allocation constraints.
 
-Module 12 measured the synthetic SFINCS solver, cached Sentinel-1 model scores, exploratory infrastructure intersections, candidate routes, hypothetical OR-Tools plans, recorded Gemini tool checks, and browser interactions. Four integration workflows passed while historical hydraulic reconstruction, local satellite accuracy metrics, mass-balance closure and operational safety remain blocked or unverified. The [evaluation methods](docs/MODULE12_EVALUATION_METHODS.md), [measured results](docs/MODULE12_RESULTS.md), and [limitations](docs/MODULE12_LIMITATIONS.md) link to machine-readable records in `results/module12/`. Run `conda run --no-capture-output -n floodtwin python scripts/module12/validate.py` from the project root. Module 13 later fixed a blank map canvas that Module 12's layer-request timing did not detect; the old timing is not a rendered-map benchmark.
+Optimization results are compared against an urgency-first greedy baseline to evaluate alternative planning strategies.
 
-## Module 13 local hackathon demonstration
+### 5. Evidence-Grounded AI Commander
 
-The final dashboard has a seven-scene guided demo, responsive map controls, actual rendered MapLibre layers, a separate synthetic SFINCS playback, candidate route and hypothetical assignment comparisons, and evidence-labeled Gemini chat. The Windows launcher builds and serves the production frontend and API on one local origin:
+The AI Commander provides a natural-language interface to the underlying computational system using Gemini function calling, with optional OpenAI integration.
+
+Rather than relying exclusively on generated responses, the agent retrieves evidence from nine specialized, read-only computational tools.
+
+Its verification mechanisms include:
+
+- Allowlisted tool execution.
+- Structured argument validation.
+- Bounded tool calls.
+- Evidence and numerical claim verification.
+- Deterministic fallback summaries.
+- Adversarial testing and unsupported-claim handling.
+
+This architecture is designed to improve the reliability of LLM-assisted reasoning by grounding responses in available scientific and computational evidence.
+
+## Experimental Results
+
+| Metric | Result |
+|---|---:|
+| Geographic study area | 24.92 km² |
+| Provisional hydraulic domain | 110.75 km² |
+| Provisional computational grid | 33,015 cells |
+| Satellite detection resolution | 10 m |
+| Model-detected water area | 2.085 km² |
+| Spatial overlap with UNOSAT polygons | 0.778 km² |
+| Directed road-network nodes | 7,733 |
+| Directed road-network edges | 15,882 |
+| Road length intersecting detected water | 475.13 m |
+| Optimally solved allocation scenarios | 3/3 |
+| Specialized AI Commander tools | 9 |
+| End-to-end integration workflows passed | 4/4 |
+
+### Routing Case Study
+
+A candidate emergency route between Qazi Medical Complex and DHQ Hospital was evaluated under different exposure policies.
+
+| Metric | Normal Route | Cautious Route |
+|---|---:|---:|
+| Route distance | 3.711 km | 4.353 km |
+| Model-detected water intersection | 304.44 m | 0 m |
+
+The cautious routing policy eliminated intersection with model-detected water on this particular route at the cost of approximately 17.3% additional travel distance.
+
+These results demonstrate the computational trade-off between route efficiency and model-estimated exposure, rather than verified road safety.
+
+### Resource Optimization
+
+CP-SAT established optimality for all three evaluated hypothetical allocation scenarios under their respective constraints.
+
+| Metric | Scenario 1 | Scenario 2 | Scenario 3 |
+|---|---:|---:|---:|
+| Priority-weighted service | 22 | 22 | 8 |
+| Unmet abstract demand | 2 | 2 | 5 |
+| Solver status | Optimal | Optimal | Optimal |
+
+Demand units represent hypothetical planning quantities, not actual people or confirmed emergency incidents.
+
+## Interactive Dashboard
+
+The FloodTwin dashboard provides seven integrated demonstration views:
+
+1. Geographic Overview
+2. Satellite Intelligence
+3. Infrastructure Impact
+4. Emergency Routing
+5. Rescue Optimization
+6. AI Commander
+7. Hydrodynamic Simulation
+
+The dashboard supports interactive geographic layers, satellite imagery visualization, route comparisons, optimization scenarios, synthetic simulation playback, and evidence-grounded conversational analysis.
+
+[View Dashboard Screenshots](results/module13/demo_screenshots/) | [Demonstration Guide](docs/MODULE13_DEMO_GUIDE.md)
+
+## Technology Stack
+
+| Category | Technologies |
+|---|---|
+| Artificial Intelligence | PyTorch, Radiance v2, Gemini, OpenAI |
+| Scientific Computing | SFINCS, HydroMT, NumPy, SciPy, Xarray |
+| Geospatial Processing | GeoPandas, Rasterio, Shapely, PyProj |
+| Graph Algorithms | NetworkX, OSMnx |
+| Mathematical Optimization | Google OR-Tools, CP-SAT |
+| Backend | Python, FastAPI |
+| Frontend | React, TypeScript, MapLibre, Vite |
+| Environment | Conda, Miniforge |
+
+## Data Sources
+
+| Source | Purpose |
+|---|---|
+| Sentinel-1 SAR | Satellite-based water detection |
+| UNOSAT | Historical flood reference polygons |
+| Copernicus GLO-30 | Surface elevation and terrain preparation |
+| OpenStreetMap | Transportation networks and infrastructure |
+| Flood Forecasting Division | Historical hydraulic observations and data availability assessment |
+
+Data provenance, preprocessing methods, and availability constraints are documented within the repository.
+
+## Getting Started
+
+### Prerequisites
+
+- Python 3.11 through Conda or Miniforge
+- Node.js and npm
+- SFINCS v2.4.0 executable for local solver experiments
+- Required geographic datasets and model artifacts
+- Gemini API key for optional live AI Commander functionality
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/rajasaifr/floodTwin.git
+cd floodTwin
+```
+
+### 2. Create the environments
+
+```bash
+conda env create -f environment.yml
+conda env create -f environment.hydromt-sfincs.yml
+conda activate floodtwin
+```
+
+### 3. Install frontend dependencies
+
+```bash
+cd frontend
+npm ci
+cd ..
+```
+
+### 4. Configure environment variables
+
+On Windows PowerShell:
+
+```powershell
+Copy-Item .env.example .env
+```
+
+Configure the required model, solver, and API settings in `.env`.
+
+API keys must remain outside version control.
+
+### 5. Prepare local artifacts
+
+Raw satellite imagery, large geographic datasets, model weights, and solver binaries are intentionally excluded from version control.
+
+Follow the documented preparation procedures in [Setup](docs/SETUP.md) and the relevant module documentation before running the complete demonstration.
+
+### 6. Launch FloodTwin
+
+From the repository root, using Windows PowerShell:
 
 ```powershell
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts/start_floodtwin.ps1 -Mode Production
 ```
 
-Open `http://127.0.0.1:8000/`, then choose **Start Guided Demo**. The launcher checks dependencies and ports and stops only its own processes when you press Enter. For hot-reload development use `-Mode Development` and open `http://127.0.0.1:5173/`. See [final integration](docs/MODULE13_FINAL_INTEGRATION.md), [deployment](docs/MODULE13_DEPLOYMENT.md), [demo guide](docs/MODULE13_DEMO_GUIDE.md), and [known limitations](docs/MODULE13_KNOWN_LIMITATIONS.md). This is a research demonstration, not a flood warning or emergency dispatch system. No public deployment has been performed.
+Open:
+
+`http://127.0.0.1:8000/`
+
+Select **Start Guided Demo** to explore the complete workflow.
+
+For development mode:
+
+```powershell
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts/start_floodtwin.ps1 -Mode Development
+```
+
+## Repository Structure
+
+```text
+floodTwin/
+├── backend/          # API, computational services and AI tools
+├── frontend/         # Interactive digital twin dashboard
+├── config/           # System configuration
+├── data/             # Geographic data and processed metadata
+├── models/           # Model provenance and configuration
+├── scenarios/        # Simulation and planning scenarios
+├── scripts/          # Processing, experiments and validation
+├── results/          # Experimental results and visualizations
+├── docs/             # Technical and research documentation
+├── environment.yml
+└── environment.hydromt-sfincs.yml
+```
+
+## Evaluation and Reproducibility
+
+FloodTwin includes component-level validation, computational experiments, adversarial testing, integration workflows, and browser-based evaluation.
+
+Detailed experimental methodologies and results are available in:
+
+- [Satellite Model Evaluation](docs/MODULE5_EVALUATION.md)
+- [Hydrodynamic Intervention Experiments](docs/MODULE4_SIMULATION_COMPARISON.md)
+- [Emergency Routing Results](docs/MODULE7_ROUTING_RESULTS.md)
+- [Resource Optimization Results](docs/MODULE8_SCENARIOS_AND_RESULTS.md)
+- [AI Commander Verification](docs/MODULE10_VERIFICATION.md)
+- [Adversarial Testing](docs/MODULE10_ADVERSARIAL_TESTING.md)
+- [End-to-End Evaluation](docs/MODULE12_RESULTS.md)
+- [Final System Integration](docs/MODULE13_FINAL_INTEGRATION.md)
+
+## Scientific Limitations
+
+FloodTwin is a research prototype rather than an operational disaster management system.
+
+- Historical hydraulic reconstruction of the August 2025 floods has not been completed due to insufficient continuous boundary conditions and corrected channel geometry.
+- Satellite detection accuracy has not been established locally because of incomplete reference coverage, acquisition timing differences, and input-domain differences.
+- Hydrodynamic intervention experiments use a separate synthetic computational grid.
+- Infrastructure intersections represent potential model-based exposure, not confirmed damage.
+- Candidate routes and hypothetical rescue assignments are not verified emergency recommendations.
+- The application has been demonstrated locally and has not been publicly deployed.
+
+These limitations are explicitly maintained within the system's outputs and documented in the [Known Limitations](docs/MODULE13_KNOWN_LIMITATIONS.md).
+
+## Future Research Directions
+
+- Calibrated historical flood reconstruction using improved hydraulic observations.
+- Domain adaptation and uncertainty quantification for satellite-based flood detection.
+- Dynamic routing under evolving environmental conditions.
+- Robust and multi-objective emergency resource optimization.
+- Multi-agent coordination for distributed disaster response planning.
+- Improved evidence-grounded reasoning and uncertainty-aware AI agents.
+
+## Research Areas
+
+Agentic AI · AI for Science · Trustworthy AI · Digital Twins · Remote Sensing · Scientific Computing · Graph Algorithms · Mathematical Optimization · Disaster Intelligence
+
+---
+
+*FloodTwin explores how artificial intelligence and computational science can work together to support complex real-world decision-making under uncertainty.*
