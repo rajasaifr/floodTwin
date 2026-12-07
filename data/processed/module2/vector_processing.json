@@ -1,0 +1,74 @@
+{
+  "processed_utc": "2026-10-19T12:04:46+00:00",
+  "crs": "EPSG:32642",
+  "osm": {
+    "counts": {
+      "roads_epsg32642.geojson": 286,
+      "road_intersections_epsg32642.geojson": 295,
+      "buildings_epsg32642.geojson": 26,
+      "bridges_epsg32642.geojson": 17,
+      "critical_facilities_epsg32642.geojson": 12,
+      "kabul_river_centerline_epsg32642.geojson": 1,
+      "other_waterways_epsg32642.geojson": 23,
+      "mapped_river_water_areas_epsg32642.geojson": 2
+    },
+    "road_length_km": 83.355,
+    "kabul_centerline_length_km": 15.421,
+    "other_waterway_length_km": 52.102,
+    "potentially_connected_waterway_segments_30m": 8,
+    "facility_by_type": {
+      "clinic": 0,
+      "doctors": 0,
+      "fire_station": 0,
+      "hospital": 4,
+      "police": 3,
+      "school": 5
+    },
+    "waterway_types": {
+      "canal": 12,
+      "pressurised": 1,
+      "river": 8,
+      "stream": 2
+    }
+  },
+  "flood_reference": {
+    "20250816": {
+      "feature_count": 35,
+      "area_km2": 3.0969,
+      "focus_overlap_pct": 12.427,
+      "source_file": "HJ2B_20250816_FloodExtent_PK.shp",
+      "output_file": "unosat_flood_reference_20250816_epsg32642.geojson"
+    },
+    "20250820": {
+      "feature_count": 143,
+      "area_km2": 2.3267,
+      "focus_overlap_pct": 9.336,
+      "source_file": "S2_20250820_FloodExtent_PK.shp",
+      "output_file": "unosat_flood_reference_20250820_epsg32642.geojson"
+    }
+  },
+  "sources": {
+    "focus_osm": {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=71.938,34.0,71.992,34.045",
+      "downloaded_utc": "2026-10-19T11:38:46+00:00",
+      "bytes": 1607328,
+      "license": "ODbL; © OpenStreetMap contributors"
+    },
+    "corridor_osm": {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=71.895,33.99,72.03,34.07",
+      "retrieved_utc": "2026-10-19T11:55:56+00:00",
+      "bytes": 4158318,
+      "sha256": "bf5179fd310889bbbf790081e917f62cb32fd7445361ae71a75f2ad71d1748e5",
+      "license": "Open Database License; © OpenStreetMap contributors",
+      "temporal_warning": "Current OSM, not an August 2025 snapshot"
+    },
+    "unosat": "https://unosat.org/products/4175"
+  },
+  "limitations": [
+    "Current OSM is not an August 2025 snapshot and is incomplete",
+    "Bridge count is bridge-tagged way segments, not surveyed structures",
+    "Mapped waterways and water polygons are not surveyed channel banks or bathymetry",
+    "30 m proximity of waterways is only a geometric connection candidate",
+    "UNOSAT polygons are preliminary observations, not water-depth truth"
+  ]
+}

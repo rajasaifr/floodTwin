@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "runtime": "headless Microsoft Edge",
+  "timings_ms": {
+    "initial_dashboard_ms": 272.94,
+    "raster_switch_ms": 12.074,
+    "route_interaction_ms": 355.094,
+    "scenario_switch_ms": 27.371,
+    "timeline_seek_ms": 15.619,
+    "playback_advance_ms": 1373.725,
+    "mock_chat_ui_ms": 87.486,
+    "mock_chat_error_ui_ms": 54.929,
+    "mobile_navigation_ms": 428.187
+  },
+  "map_rendered": true,
+  "raster_switch": true,
+  "timeline_playback": true,
+  "chat": "mocked UI success/error; no live API call",
+  "page_errors": [],
+  "failed_api": [
+    "503 http://127.0.0.1:8000/commander/chat"
+  ],
+  "expected_mock_503": "/commander/chat"
+}

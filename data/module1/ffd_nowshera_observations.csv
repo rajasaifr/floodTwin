@@ -1,0 +1,7 @@
+date_pst,time_pst,station,river,observed_inflow_thousand_cusecs,observed_outflow_thousand_cusecs,observed_inflow_m3_s,source_url,pdf_sha256
+2025-08-16,06:00,Nowshera,Kabul,109.9,109.9,3112.02,https://ffd.pmd.gov.pk/bulletins/archive/194/download,cfe4ab7b4ea939584e10fe8bb3a563cd60529cadf7b0b79113f9f2b955063a3e
+2025-08-17,06:00,Nowshera,Kabul,54.8,54.8,1551.76,https://ffd.pmd.gov.pk/bulletins/archive/198/download,5912d967eb94021ec63dbb73f0e64aa034be367bec86ca6cfc4b3d032f88ab7f
+2025-08-18,06:00,Nowshera,Kabul,51.1,51.1,1446.99,https://ffd.pmd.gov.pk/bulletins/archive/202/download,6b1e177d069b6eb56ffe9d0e8611613d872e7b37d325fee4541cfe8cd7335a15
+2025-08-19,06:00,Nowshera,Kabul,59.8,59.8,1693.35,https://ffd.pmd.gov.pk/bulletins/archive/206/download,d36c99d88f037fb50887f4a204c5ca102e5025def71b36207d69401784825703
+2025-08-20,06:00,Nowshera,Kabul,42.2,42.2,1194.97,https://ffd.pmd.gov.pk/bulletins/archive/210/download,e1cd90a92110d40f02a47322b25b63fe2b95952476a9d0490be7236be4e51a50
+2025-08-21,06:00,Nowshera,Kabul,42.2,42.2,1194.97,https://ffd.pmd.gov.pk/bulletins/archive/214/download,81a6f128a15bde9be595e4569900f65e7f13ebe4eac5205d631df91cae16b98e

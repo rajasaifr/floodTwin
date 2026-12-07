@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "minimal_model_access": true,
+  "actual_function_call": "analyze_flood_impact",
+  "final_explanation_present": true,
+  "model_wording_accepted": false,
+  "verified_road_intersection_km": 0.475133,
+  "answer": "In the exploratory overlay, 0.475133 km of mapped roads intersect model-detected water; 1 mapped building intersects it and 0 mapped facilities do.",
+  "evidence": [
+    {
+      "source_id": "data/processed/module6/impact_summary.json",
+      "classification": "ai_detected"
+    }
+  ],
+  "warnings": [
+    "AI-detected water is exploratory; local accuracy is unverified and scores are uncalibrated.",
+    "Intersection is not confirmed damage, closure, or road safety; OSM inventory is incomplete."
+  ]
+}

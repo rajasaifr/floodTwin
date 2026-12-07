@@ -1,0 +1,65 @@
+{
+  "classification": "integration_evaluation_with_blocked_science",
+  "api_status_codes": {
+    "/health": 200,
+    "/satellite/status": 200,
+    "/impact/summary": 200,
+    "/routing/network": 200,
+    "/optimization/status": 200,
+    "/commander/status": 200,
+    "/dashboard/synthetic/status": 200
+  },
+  "workflows": {
+    "satellite_intelligence": {
+      "status": "PASS",
+      "stages": [
+        "dated_raster_and_model_scores",
+        "mask_and_positive_overlap",
+        "impact_overlay",
+        "dashboard_api"
+      ],
+      "limits": [
+        "formal_accuracy_BLOCKED",
+        "damage_unverified"
+      ]
+    },
+    "emergency_response": {
+      "status": "PASS",
+      "stages": [
+        "exploratory_road_exposure",
+        "candidate_route",
+        "hypothetical_assignment",
+        "recorded_live_grounded_commander"
+      ],
+      "limits": [
+        "closures_unverified",
+        "real_demand_unavailable"
+      ]
+    },
+    "flood_intervention": {
+      "status": "PASS",
+      "stages": [
+        "synthetic_SFINCS_repeat",
+        "synthetic_weir_sensitivity",
+        "comparison",
+        "separate_dashboard_view"
+      ],
+      "limits": [
+        "historical_reconstruction_BLOCKED",
+        "mass_balance_closure_BLOCKED"
+      ]
+    },
+    "ai_commander": {
+      "status": "PASS",
+      "stages": [
+        "recorded_natural_question",
+        "validated_read_only_tool",
+        "grounded_number",
+        "evidence_and_warnings"
+      ],
+      "limits": [
+        "broad_natural_language_reliability_unproven"
+      ]
+    }
+  }
+}

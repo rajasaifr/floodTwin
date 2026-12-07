@@ -1,0 +1,216 @@
+{
+  "status": "PASS",
+  "classification": "hypothetical_operational_experiments",
+  "independent_constraint_checks": true,
+  "scenarios": [
+    {
+      "scenario_id": "normal_conditions",
+      "policy": "normal",
+      "team_count": 3,
+      "destination_count": 5,
+      "solver_status": "OPTIMAL",
+      "solver_runtime_s": 0.002814,
+      "assignments": [
+        {
+          "team_id": "team_general_police",
+          "destination_id": "city_marker_general",
+          "units": 2,
+          "route_id": "normal__n5636031361__n849956614"
+        },
+        {
+          "team_id": "team_multi_hospital",
+          "destination_id": "cmh_medical",
+          "units": 1,
+          "route_id": "normal__n7921483879__n3255369034"
+        },
+        {
+          "team_id": "team_med_qazi",
+          "destination_id": "dhq_medical",
+          "units": 2,
+          "route_id": "normal__n6625186477__n850614141"
+        }
+      ],
+      "optimized": {
+        "served_destinations": 3,
+        "fully_served_destinations": 3,
+        "weighted_demand_served": 22,
+        "weighted_unmet_penalty": 5,
+        "unserved_demand_units": 2,
+        "unmet_by_destination": {
+          "dhq_medical": 0,
+          "city_marker_general": 0,
+          "cmh_medical": 0,
+          "school_general": 1,
+          "police_general": 1
+        },
+        "unreachable_destinations": [],
+        "network_unreachable_destinations": [],
+        "unserviceable_destinations": [],
+        "total_estimated_travel_min": 15.468,
+        "maximum_estimated_response_min": 6.07
+      },
+      "greedy": {
+        "served_destinations": 2,
+        "fully_served_destinations": 2,
+        "weighted_demand_served": 18,
+        "weighted_unmet_penalty": 9,
+        "unserved_demand_units": 3,
+        "unmet_by_destination": {
+          "dhq_medical": 0,
+          "city_marker_general": 0,
+          "cmh_medical": 1,
+          "school_general": 1,
+          "police_general": 1
+        },
+        "unreachable_destinations": [],
+        "network_unreachable_destinations": [],
+        "unserviceable_destinations": [],
+        "total_estimated_travel_min": 13.583,
+        "maximum_estimated_response_min": 6.07
+      }
+    },
+    {
+      "scenario_id": "flood_aware",
+      "policy": "cautious",
+      "team_count": 3,
+      "destination_count": 5,
+      "solver_status": "OPTIMAL",
+      "solver_runtime_s": 0.001497,
+      "assignments": [
+        {
+          "team_id": "team_general_police",
+          "destination_id": "city_marker_general",
+          "units": 2,
+          "route_id": "cautious__n5636031361__n849956614"
+        },
+        {
+          "team_id": "team_multi_hospital",
+          "destination_id": "cmh_medical",
+          "units": 1,
+          "route_id": "cautious__n7921483879__n3255369034"
+        },
+        {
+          "team_id": "team_med_qazi",
+          "destination_id": "dhq_medical",
+          "units": 2,
+          "route_id": "cautious__n6625186477__n850614141"
+        }
+      ],
+      "optimized": {
+        "served_destinations": 3,
+        "fully_served_destinations": 3,
+        "weighted_demand_served": 22,
+        "weighted_unmet_penalty": 5,
+        "unserved_demand_units": 2,
+        "unmet_by_destination": {
+          "dhq_medical": 0,
+          "city_marker_general": 0,
+          "cmh_medical": 0,
+          "school_general": 1,
+          "police_general": 1
+        },
+        "unreachable_destinations": [],
+        "network_unreachable_destinations": [],
+        "unserviceable_destinations": [],
+        "total_estimated_travel_min": 24.48,
+        "maximum_estimated_response_min": 14.707
+      },
+      "greedy": {
+        "served_destinations": 2,
+        "fully_served_destinations": 2,
+        "weighted_demand_served": 18,
+        "weighted_unmet_penalty": 9,
+        "unserved_demand_units": 3,
+        "unmet_by_destination": {
+          "dhq_medical": 0,
+          "city_marker_general": 0,
+          "cmh_medical": 1,
+          "school_general": 1,
+          "police_general": 1
+        },
+        "unreachable_destinations": [],
+        "network_unreachable_destinations": [],
+        "unserviceable_destinations": [],
+        "total_estimated_travel_min": 22.22,
+        "maximum_estimated_response_min": 14.707
+      }
+    },
+    {
+      "scenario_id": "limited_resources",
+      "policy": "conservative",
+      "team_count": 3,
+      "destination_count": 5,
+      "solver_status": "OPTIMAL",
+      "solver_runtime_s": 0.00072,
+      "assignments": [
+        {
+          "team_id": "team_med_qazi",
+          "destination_id": "dhq_medical",
+          "units": 1,
+          "route_id": "conservative__n6625186477__n850614141"
+        },
+        {
+          "team_id": "team_general_police",
+          "destination_id": "school_general",
+          "units": 1,
+          "route_id": "conservative__n5636031361__n307526383"
+        }
+      ],
+      "optimized": {
+        "served_destinations": 2,
+        "fully_served_destinations": 1,
+        "weighted_demand_served": 8,
+        "weighted_unmet_penalty": 19,
+        "unserved_demand_units": 5,
+        "unmet_by_destination": {
+          "dhq_medical": 1,
+          "city_marker_general": 2,
+          "cmh_medical": 1,
+          "school_general": 0,
+          "police_general": 1
+        },
+        "unreachable_destinations": [
+          "city_marker_general",
+          "cmh_medical",
+          "police_general"
+        ],
+        "network_unreachable_destinations": [],
+        "unserviceable_destinations": [
+          "city_marker_general",
+          "cmh_medical",
+          "police_general"
+        ],
+        "total_estimated_travel_min": 16.469,
+        "maximum_estimated_response_min": 14.707
+      },
+      "greedy": {
+        "served_destinations": 2,
+        "fully_served_destinations": 1,
+        "weighted_demand_served": 8,
+        "weighted_unmet_penalty": 19,
+        "unserved_demand_units": 5,
+        "unmet_by_destination": {
+          "dhq_medical": 1,
+          "city_marker_general": 2,
+          "cmh_medical": 1,
+          "school_general": 0,
+          "police_general": 1
+        },
+        "unreachable_destinations": [
+          "city_marker_general",
+          "cmh_medical",
+          "police_general"
+        ],
+        "network_unreachable_destinations": [],
+        "unserviceable_destinations": [
+          "city_marker_general",
+          "cmh_medical",
+          "police_general"
+        ],
+        "total_estimated_travel_min": 16.469,
+        "maximum_estimated_response_min": 14.707
+      }
+    }
+  ],
+  "warning": "Demand, teams, and priorities are artificial; routes are candidates only."
+}

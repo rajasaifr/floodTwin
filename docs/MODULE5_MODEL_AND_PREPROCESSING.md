@@ -1,0 +1,9 @@
+# Module 5 model and preprocessing
+
+The pretrained checkpoint is [Radiance SEN1Floods11](https://huggingface.co/stratus-labs/radiance-sen1floods11-v1), corrected v2 checkpoint `best.pt`, repository revision `abb11400995b05dc1045ee65ea3e7355a957fc87`. Checkpoint SHA-256 is `67db990f10d69126e9c1de800562504903c2043da6c3fc705cdad148829b7b3b`; `models/radiance/provenance.json` also records the model-code hash, architecture and CC-BY-4.0 license. The legacy v1 checkpoint was not used. No training or fine-tuning occurred.
+
+`backend/satellite/preprocessing.py` requires georeferenced EPSG:32642 VV then VH channels in dB. It checks valid pixels, clips to [-60, 20] dB and applies model-card channel means [-12.577, -20.265] and standard deviations [5.176, 5.870]. `backend/satellite/inference.py` uses 224 × 224 overlapping windows, stride 112, batch 4, evaluation mode and no gradients. Overlap scores are averaged, and no-data pixels remain no-data. `backend/satellite/postprocessing.py` writes aligned float32 scores, a binary mask at the documented **0.25** score threshold, and georeferenced GeoJSON polygons.
+
+The recorded actual run used an NVIDIA RTX A4000 via CUDA; model inference time was 1.365 seconds for the cached 515 × 515 flood image. Scores are **uncalibrated**, and the RTC gamma0 versus training sigma0 difference may materially change detection. The 0.25 threshold was fixed for this experiment, not tuned against local UNOSAT labels.
+
+To verify cached artifacts without rerunning inference: `conda run --no-capture-output -n floodtwin python scripts/module5/validate.py`. The full reproduction sequence is `download_model.py`, `prepare_sentinel.py`, `run_inference.py`, `prepare_reference.py`, `evaluate.py`, `generate_maps.py` in `scripts/module5/`. Reusing the checked checkpoint and SAR scenes avoids network downloads; `run_inference.py` rewrites products and is unnecessary for routine validation.

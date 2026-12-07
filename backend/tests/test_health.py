@@ -1,0 +1,16 @@
+"""Public Module 0 API contract."""
+
+from fastapi.testclient import TestClient
+
+from backend.api.main import app
+
+
+def test_health() -> None:
+    response = TestClient(app).get("/health")
+
+    assert response.status_code == 200
+    assert response.json() == {
+        "status": "ok",
+        "project": "FloodTwin",
+        "module": 0,
+    }

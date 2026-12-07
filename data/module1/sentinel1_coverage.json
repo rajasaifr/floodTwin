@@ -1,0 +1,196 @@
+{
+  "source": "ASF DAAC Sentinel-1 search metadata",
+  "catalog": "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S1_GRD",
+  "checked_utc": "2026-10-19T11:44:49+00:00",
+  "start": "2025-08-05T00:00:00Z",
+  "end": "2025-08-25T00:00:00Z",
+  "candidates": {
+    "A": {
+      "query_url": "https://api.daac.asf.alaska.edu/services/search/param?platform=Sentinel-1&processingLevel=GRD_HD&start=2025-08-05T00%3A00%3A00Z&end=2025-08-25T00%3A00%3A00Z&bbox=71.823%2C34.008%2C71.877%2C34.053&output=json",
+      "scene_count": 4,
+      "scenes": [
+        {
+          "granuleName": "S1A_IW_GRDH_1SDV_20250821T011545_20250821T011610_060627_078ADA_DE21",
+          "sceneId": "S1A_IW_GRDH_1SDV_20250821T011545_20250821T011610_060627_078ADA_DE21",
+          "startTime": "2025-08-21T01:15:45Z",
+          "stopTime": "2025-08-21T01:16:10Z",
+          "flightDirection": "DESCENDING",
+          "polarization": "VV+VH",
+          "processingLevel": "GRD_HD",
+          "beamMode": "IW",
+          "absoluteOrbit": 60627,
+          "centerLat": "33.4073",
+          "centerLon": "71.3435",
+          "stringFootprint": "POLYGON ((72.879936 33.948566, 70.124069 34.355743, 69.82431 32.852463, 72.532646 32.443066, 72.879936 33.948566))"
+        },
+        {
+          "granuleName": "S1A_IW_GRDH_1SDV_20250820T131318_20250820T131343_060620_078A87_8E96",
+          "sceneId": "S1A_IW_GRDH_1SDV_20250820T131318_20250820T131343_060620_078A87_8E96",
+          "startTime": "2025-08-20T13:13:18Z",
+          "stopTime": "2025-08-20T13:13:43Z",
+          "flightDirection": "ASCENDING",
+          "polarization": "VV+VH",
+          "processingLevel": "GRD_HD",
+          "beamMode": "IW",
+          "absoluteOrbit": 60620,
+          "centerLat": "33.7634",
+          "centerLon": "71.8671",
+          "stringFootprint": "POLYGON ((70.668335 32.798645, 73.386223 33.207409, 73.096481 34.712002, 70.330429 34.305687, 70.668335 32.798645))"
+        },
+        {
+          "granuleName": "S1A_IW_GRDH_1SDV_20250809T011545_20250809T011610_060452_0783F6_EB0E",
+          "sceneId": "S1A_IW_GRDH_1SDV_20250809T011545_20250809T011610_060452_0783F6_EB0E",
+          "startTime": "2025-08-09T01:15:45Z",
+          "stopTime": "2025-08-09T01:16:10Z",
+          "flightDirection": "DESCENDING",
+          "polarization": "VV+VH",
+          "processingLevel": "GRD_HD",
+          "beamMode": "IW",
+          "absoluteOrbit": 60452,
+          "centerLat": "33.4073",
+          "centerLon": "71.3423",
+          "stringFootprint": "POLYGON ((72.878761 33.948639, 70.122879 34.355755, 69.823151 32.852379, 72.531502 32.443047, 72.878761 33.948639))"
+        },
+        {
+          "granuleName": "S1A_IW_GRDH_1SDV_20250808T131318_20250808T131343_060445_0783A3_B247",
+          "sceneId": "S1A_IW_GRDH_1SDV_20250808T131318_20250808T131343_060445_0783A3_B247",
+          "startTime": "2025-08-08T13:13:18Z",
+          "stopTime": "2025-08-08T13:13:43Z",
+          "flightDirection": "ASCENDING",
+          "polarization": "VV+VH",
+          "processingLevel": "GRD_HD",
+          "beamMode": "IW",
+          "absoluteOrbit": 60445,
+          "centerLat": "33.7634",
+          "centerLon": "71.8676",
+          "stringFootprint": "POLYGON ((70.668777 32.798656, 73.386772 33.207371, 73.097183 34.711979, 70.331009 34.305714, 70.668777 32.798656))"
+        }
+      ]
+    },
+    "B": {
+      "query_url": "https://api.daac.asf.alaska.edu/services/search/param?platform=Sentinel-1&processingLevel=GRD_HD&start=2025-08-05T00%3A00%3A00Z&end=2025-08-25T00%3A00%3A00Z&bbox=71.925%2C34.008%2C71.979%2C34.053&output=json",
+      "scene_count": 4,
+      "scenes": [
+        {
+          "granuleName": "S1A_IW_GRDH_1SDV_20250821T011545_20250821T011610_060627_078ADA_DE21",
+          "sceneId": "S1A_IW_GRDH_1SDV_20250821T011545_20250821T011610_060627_078ADA_DE21",
+          "startTime": "2025-08-21T01:15:45Z",
+          "stopTime": "2025-08-21T01:16:10Z",
+          "flightDirection": "DESCENDING",
+          "polarization": "VV+VH",
+          "processingLevel": "GRD_HD",
+          "beamMode": "IW",
+          "absoluteOrbit": 60627,
+          "centerLat": "33.4073",
+          "centerLon": "71.3435",
+          "stringFootprint": "POLYGON ((72.879936 33.948566, 70.124069 34.355743, 69.82431 32.852463, 72.532646 32.443066, 72.879936 33.948566))"
+        },
+        {
+          "granuleName": "S1A_IW_GRDH_1SDV_20250820T131318_20250820T131343_060620_078A87_8E96",
+          "sceneId": "S1A_IW_GRDH_1SDV_20250820T131318_20250820T131343_060620_078A87_8E96",
+          "startTime": "2025-08-20T13:13:18Z",
+          "stopTime": "2025-08-20T13:13:43Z",
+          "flightDirection": "ASCENDING",
+          "polarization": "VV+VH",
+          "processingLevel": "GRD_HD",
+          "beamMode": "IW",
+          "absoluteOrbit": 60620,
+          "centerLat": "33.7634",
+          "centerLon": "71.8671",
+          "stringFootprint": "POLYGON ((70.668335 32.798645, 73.386223 33.207409, 73.096481 34.712002, 70.330429 34.305687, 70.668335 32.798645))"
+        },
+        {
+          "granuleName": "S1A_IW_GRDH_1SDV_20250809T011545_20250809T011610_060452_0783F6_EB0E",
+          "sceneId": "S1A_IW_GRDH_1SDV_20250809T011545_20250809T011610_060452_0783F6_EB0E",
+          "startTime": "2025-08-09T01:15:45Z",
+          "stopTime": "2025-08-09T01:16:10Z",
+          "flightDirection": "DESCENDING",
+          "polarization": "VV+VH",
+          "processingLevel": "GRD_HD",
+          "beamMode": "IW",
+          "absoluteOrbit": 60452,
+          "centerLat": "33.4073",
+          "centerLon": "71.3423",
+          "stringFootprint": "POLYGON ((72.878761 33.948639, 70.122879 34.355755, 69.823151 32.852379, 72.531502 32.443047, 72.878761 33.948639))"
+        },
+        {
+          "granuleName": "S1A_IW_GRDH_1SDV_20250808T131318_20250808T131343_060445_0783A3_B247",
+          "sceneId": "S1A_IW_GRDH_1SDV_20250808T131318_20250808T131343_060445_0783A3_B247",
+          "startTime": "2025-08-08T13:13:18Z",
+          "stopTime": "2025-08-08T13:13:43Z",
+          "flightDirection": "ASCENDING",
+          "polarization": "VV+VH",
+          "processingLevel": "GRD_HD",
+          "beamMode": "IW",
+          "absoluteOrbit": 60445,
+          "centerLat": "33.7634",
+          "centerLon": "71.8676",
+          "stringFootprint": "POLYGON ((70.668777 32.798656, 73.386772 33.207371, 73.097183 34.711979, 70.331009 34.305714, 70.668777 32.798656))"
+        }
+      ]
+    },
+    "C": {
+      "query_url": "https://api.daac.asf.alaska.edu/services/search/param?platform=Sentinel-1&processingLevel=GRD_HD&start=2025-08-05T00%3A00%3A00Z&end=2025-08-25T00%3A00%3A00Z&bbox=71.938%2C34.0%2C71.992%2C34.045&output=json",
+      "scene_count": 4,
+      "scenes": [
+        {
+          "granuleName": "S1A_IW_GRDH_1SDV_20250821T011545_20250821T011610_060627_078ADA_DE21",
+          "sceneId": "S1A_IW_GRDH_1SDV_20250821T011545_20250821T011610_060627_078ADA_DE21",
+          "startTime": "2025-08-21T01:15:45Z",
+          "stopTime": "2025-08-21T01:16:10Z",
+          "flightDirection": "DESCENDING",
+          "polarization": "VV+VH",
+          "processingLevel": "GRD_HD",
+          "beamMode": "IW",
+          "absoluteOrbit": 60627,
+          "centerLat": "33.4073",
+          "centerLon": "71.3435",
+          "stringFootprint": "POLYGON ((72.879936 33.948566, 70.124069 34.355743, 69.82431 32.852463, 72.532646 32.443066, 72.879936 33.948566))"
+        },
+        {
+          "granuleName": "S1A_IW_GRDH_1SDV_20250820T131318_20250820T131343_060620_078A87_8E96",
+          "sceneId": "S1A_IW_GRDH_1SDV_20250820T131318_20250820T131343_060620_078A87_8E96",
+          "startTime": "2025-08-20T13:13:18Z",
+          "stopTime": "2025-08-20T13:13:43Z",
+          "flightDirection": "ASCENDING",
+          "polarization": "VV+VH",
+          "processingLevel": "GRD_HD",
+          "beamMode": "IW",
+          "absoluteOrbit": 60620,
+          "centerLat": "33.7634",
+          "centerLon": "71.8671",
+          "stringFootprint": "POLYGON ((70.668335 32.798645, 73.386223 33.207409, 73.096481 34.712002, 70.330429 34.305687, 70.668335 32.798645))"
+        },
+        {
+          "granuleName": "S1A_IW_GRDH_1SDV_20250809T011545_20250809T011610_060452_0783F6_EB0E",
+          "sceneId": "S1A_IW_GRDH_1SDV_20250809T011545_20250809T011610_060452_0783F6_EB0E",
+          "startTime": "2025-08-09T01:15:45Z",
+          "stopTime": "2025-08-09T01:16:10Z",
+          "flightDirection": "DESCENDING",
+          "polarization": "VV+VH",
+          "processingLevel": "GRD_HD",
+          "beamMode": "IW",
+          "absoluteOrbit": 60452,
+          "centerLat": "33.4073",
+          "centerLon": "71.3423",
+          "stringFootprint": "POLYGON ((72.878761 33.948639, 70.122879 34.355755, 69.823151 32.852379, 72.531502 32.443047, 72.878761 33.948639))"
+        },
+        {
+          "granuleName": "S1A_IW_GRDH_1SDV_20250808T131318_20250808T131343_060445_0783A3_B247",
+          "sceneId": "S1A_IW_GRDH_1SDV_20250808T131318_20250808T131343_060445_0783A3_B247",
+          "startTime": "2025-08-08T13:13:18Z",
+          "stopTime": "2025-08-08T13:13:43Z",
+          "flightDirection": "ASCENDING",
+          "polarization": "VV+VH",
+          "processingLevel": "GRD_HD",
+          "beamMode": "IW",
+          "absoluteOrbit": 60445,
+          "centerLat": "33.7634",
+          "centerLon": "71.8676",
+          "stringFootprint": "POLYGON ((70.668777 32.798656, 73.386772 33.207371, 73.097183 34.711979, 70.331009 34.305714, 70.668777 32.798656))"
+        }
+      ]
+    }
+  },
+  "note": "Search metadata only; no SAR raster downloaded or flood inference performed."
+}

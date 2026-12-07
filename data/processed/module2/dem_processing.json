@@ -1,0 +1,104 @@
+{
+  "processed_utc": "2026-10-19T12:04:38+00:00",
+  "source_catalog": "https://registry.opendata.aws/copernicus-dem/",
+  "source_product": "Copernicus DEM GLO-30 Public COG, 2021 release",
+  "requested_2024_release_status": "Not downloaded: Copernicus Data Space requires a registered account/token for native 2024_1 products",
+  "source_kind": "digital surface model",
+  "vertical_datum": "EGM2008 geoid heights per product documentation",
+  "source_crs": "EPSG:4326",
+  "target_crs": "EPSG:32642",
+  "target_resolution_m": 30.0,
+  "resampling": "bilinear",
+  "source_tile_windows": [
+    {
+      "tile_url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N33_00_E071_00_DEM/Copernicus_DSM_COG_10_N33_00_E071_00_DEM.tif",
+      "local_window": "data/raw/module2/copernicus_dem/glo30_2021_N33_E071_domain_window.tif",
+      "source_release": "Copernicus DEM GLO-30 Public COG, 2021 release",
+      "window_bounds_epsg4326": [
+        71.89430556,
+        33.98958333,
+        71.99986111,
+        34.00013889
+      ],
+      "resolution_degrees": [
+        0.0002777777777777778,
+        0.0002777777777777778
+      ],
+      "pixels": 14440,
+      "valid_pixels": 14440,
+      "sha256": "6408ff1ffe27fdf456127c3e587bf5b9f72708080864fbc9b73b0b5bd0824946"
+    },
+    {
+      "tile_url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N34_00_E071_00_DEM/Copernicus_DSM_COG_10_N34_00_E071_00_DEM.tif",
+      "local_window": "data/raw/module2/copernicus_dem/glo30_2021_N34_E071_domain_window.tif",
+      "source_release": "Copernicus DEM GLO-30 Public COG, 2021 release",
+      "window_bounds_epsg4326": [
+        71.89430556,
+        34.00013889,
+        71.99986111,
+        34.07069444
+      ],
+      "resolution_degrees": [
+        0.0002777777777777778,
+        0.0002777777777777778
+      ],
+      "pixels": 96520,
+      "valid_pixels": 96520,
+      "sha256": "e9e98601897f236aed90e1b9b321d26d54c65b762a277c745d3629d969ebb967"
+    },
+    {
+      "tile_url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N33_00_E072_00_DEM/Copernicus_DSM_COG_10_N33_00_E072_00_DEM.tif",
+      "local_window": "data/raw/module2/copernicus_dem/glo30_2021_N33_E072_domain_window.tif",
+      "source_release": "Copernicus DEM GLO-30 Public COG, 2021 release",
+      "window_bounds_epsg4326": [
+        71.99986111,
+        33.98958333,
+        72.03041667,
+        34.00013889
+      ],
+      "resolution_degrees": [
+        0.0002777777777777778,
+        0.0002777777777777778
+      ],
+      "pixels": 4180,
+      "valid_pixels": 4180,
+      "sha256": "5777836976bd29c097801c31d382e5fa303de8b04a3e9e9c7f7ebac2708e1daa"
+    },
+    {
+      "tile_url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N34_00_E072_00_DEM/Copernicus_DSM_COG_10_N34_00_E072_00_DEM.tif",
+      "local_window": "data/raw/module2/copernicus_dem/glo30_2021_N34_E072_domain_window.tif",
+      "source_release": "Copernicus DEM GLO-30 Public COG, 2021 release",
+      "window_bounds_epsg4326": [
+        71.99986111,
+        34.00013889,
+        72.03041667,
+        34.07069444
+      ],
+      "resolution_degrees": [
+        0.0002777777777777778,
+        0.0002777777777777778
+      ],
+      "pixels": 27940,
+      "valid_pixels": 27940,
+      "sha256": "8979b52e5df9ddb592754bfec3da60f0f5d3dbf11bb1ca6af253332aaf3c9dda"
+    }
+  ],
+  "target_size_pixels": [
+    425,
+    309
+  ],
+  "inside_domain_pixels": 123054,
+  "valid_inside_domain_pixels": 123054,
+  "coverage_inside_domain_pct": 100.0,
+  "elevation_min_m": 281.5,
+  "elevation_max_m": 349.211,
+  "elevation_p01_m": 282.0,
+  "elevation_p99_m": 332.806,
+  "slope_valid_pixels": 121593,
+  "limitations": [
+    "DSM is not a bare-earth terrain model",
+    "No measured riverbed or embankment correction",
+    "Bilinear reprojection changes individual pixel values",
+    "Slope/hillshade are descriptive only"
+  ]
+}

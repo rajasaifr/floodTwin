@@ -1,0 +1,15 @@
+{
+"type": "FeatureCollection",
+"name": "rescue_locations",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::32642" } },
+"features": [
+{ "type": "Feature", "properties": { "osm_id": "n11434275884", "name": "Qazi Hussain Ahmed Medical Complex", "kind": "hospital", "hypothetical_team_start": true, "hypothetical_target": false }, "geometry": { "type": "Point", "coordinates": [ 776157.468732200097293, 3767736.827056236565113 ] } },
+{ "type": "Feature", "properties": { "osm_id": "n4142371391", "name": "Police", "kind": "police", "hypothetical_team_start": false, "hypothetical_target": true }, "geometry": { "type": "Point", "coordinates": [ 774494.924306916305795, 3767662.697508194018155 ] } },
+{ "type": "Feature", "properties": { "osm_id": "n4273483395", "name": "DHQ Hospital Nowshera", "kind": "hospital", "hypothetical_team_start": false, "hypothetical_target": true }, "geometry": { "type": "Point", "coordinates": [ 774780.762842551572248, 3767359.791800635866821 ] } },
+{ "type": "Feature", "properties": { "osm_id": "n8280575221", "name": "Hospital", "kind": "hospital", "hypothetical_team_start": true, "hypothetical_target": false }, "geometry": { "type": "Point", "coordinates": [ 775952.97993763233535, 3767717.108070564456284 ] } },
+{ "type": "Feature", "properties": { "osm_id": "w319127713", "name": "تھانہ", "kind": "police", "hypothetical_team_start": true, "hypothetical_target": false }, "geometry": { "type": "Point", "coordinates": [ 775811.446126613300294, 3766519.037786365952343 ] } },
+{ "type": "Feature", "properties": { "osm_id": "w319129156", "name": "CMH Nowshera", "kind": "hospital", "hypothetical_team_start": false, "hypothetical_target": true }, "geometry": { "type": "Point", "coordinates": [ 775673.470794273074716, 3766349.413498244713992 ] } },
+{ "type": "Feature", "properties": { "osm_id": "w319202593", "name": "Govt. High School No-1 - Nowkhar", "kind": "school", "hypothetical_team_start": false, "hypothetical_target": true }, "geometry": { "type": "Point", "coordinates": [ 775755.780822185333818, 3766831.232708959840238 ] } },
+{ "type": "Feature", "properties": { "osm_id": "n90536341", "name": "Nowshera city marker", "kind": "city_marker_not_boundary", "hypothetical_team_start": false, "hypothetical_target": true }, "geometry": { "type": "Point", "coordinates": [ 775311.649500673054717, 3767890.404912772588432 ] } }
+]
+}

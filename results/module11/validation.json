@@ -1,0 +1,33 @@
+{
+  "module": 11,
+  "status": "PASS",
+  "checks": {
+    "/health": "PASS",
+    "/dashboard/layers/study_area": "PASS",
+    "/dashboard/layers/river": "PASS",
+    "/dashboard/layers/satellite_water": "PASS",
+    "/dashboard/layers/exposed_roads": "PASS",
+    "/dashboard/rasters/satellite_vv.png": "PASS",
+    "/dashboard/rasters/satellite_mask.png": "PASS",
+    "/dashboard/rasters/satellite_probability.png": "PASS",
+    "/dashboard/synthetic/frames/smoke/0": "PASS",
+    "/dashboard/synthetic/frames/baseline/0": "PASS",
+    "/dashboard/synthetic/frames/barrier/0": "PASS",
+    "/dashboard/synthetic/frames/difference/0": "PASS",
+    "/dashboard/synthetic/comparison": "PASS",
+    "/impact/summary": "PASS",
+    "/routing/status": "PASS",
+    "/optimization/status": "PASS",
+    "/commander/status": "PASS",
+    "browser_interactions": "PASS",
+    "gemini_remaining_eight": "PASS",
+    "gemini_multi_turn": "PASS",
+    "gemini_impact": "PASS",
+    "documentation": "PASS",
+    "frontend_bundle": "PASS"
+  },
+  "scientific_gaps": [
+    "historical_SFINCS_reconstruction_blocked",
+    "local_satellite_accuracy_blocked"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "sdk": "2.32.0",
+  "selected_provider": "gemini",
+  "selected_model": "gemini-3.5-flash-lite",
+  "key_present": true,
+  "tool_schemas": 9,
+  "cached_tools_verified": 9,
+  "adversarial_cases": 25,
+  "adversarial_failed": 0,
+  "live_gemini": "PASS"
+}

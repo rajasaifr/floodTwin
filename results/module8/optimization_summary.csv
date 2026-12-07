@@ -1,0 +1,7 @@
+scenario_id,method,solver_status,served_destinations,weighted_demand_served,unserved_demand_units,total_estimated_travel_min,maximum_estimated_response_min,unreachable_destination_count,network_unreachable_destination_count,solver_runtime_s
+normal_conditions,cp_sat,OPTIMAL,3,22,2,15.468,6.07,0,0,0.002814
+normal_conditions,greedy,HEURISTIC,2,18,3,13.583,6.07,0,0,
+flood_aware,cp_sat,OPTIMAL,3,22,2,24.48,14.707,0,0,0.001497
+flood_aware,greedy,HEURISTIC,2,18,3,22.22,14.707,0,0,
+limited_resources,cp_sat,OPTIMAL,2,8,5,16.469,14.707,3,0,0.00072
+limited_resources,greedy,HEURISTIC,2,8,5,16.469,14.707,3,0,

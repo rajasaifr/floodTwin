@@ -1,0 +1,107 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "candidate": "A",
+        "name": "Western Nowshera floodplain"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.877,
+              34.008
+            ],
+            [
+              71.877,
+              34.053
+            ],
+            [
+              71.823,
+              34.053
+            ],
+            [
+              71.823,
+              34.008
+            ],
+            [
+              71.877,
+              34.008
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "candidate": "B",
+        "name": "Central Nowshera urban floodplain"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.979,
+              34.008
+            ],
+            [
+              71.979,
+              34.053
+            ],
+            [
+              71.925,
+              34.053
+            ],
+            [
+              71.925,
+              34.008
+            ],
+            [
+              71.979,
+              34.008
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "candidate": "C",
+        "name": "Eastern Nowshera town and floodplain"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.992,
+              34.0
+            ],
+            [
+              71.992,
+              34.045
+            ],
+            [
+              71.938,
+              34.045
+            ],
+            [
+              71.938,
+              34.0
+            ],
+            [
+              71.992,
+              34.0
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

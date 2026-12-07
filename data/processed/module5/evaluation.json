@@ -1,0 +1,19 @@
+{
+  "status": "BLOCKED: local accuracy metrics cannot be computed defensibly",
+  "reason": "UNOSAT 20 August package has no analysis-coverage layer; outside flood polygons is not confirmed dry. Sentinel-2 and Sentinel-1 acquisitions differ by about 4 h 38 min, and RTC gamma0 differs from the model training domain.",
+  "iou": null,
+  "precision": null,
+  "recall": null,
+  "f1": null,
+  "confusion_matrix": null,
+  "common_evaluation_area_m2": 0,
+  "model_threshold": 0.25,
+  "predicted_water_area_m2": 2085100,
+  "reference_flood_area_m2": 2326100,
+  "descriptive_overlap_area_m2": 777800,
+  "descriptive_reference_coverage_fraction": 0.33437943338635484,
+  "otsu_vh_threshold_db": -17.004642486572266,
+  "otsu_pre_to_flood_darkening_area_m2": 2354500,
+  "otsu_descriptive_overlap_area_m2": 370700,
+  "note": "Overlap is descriptive, not an accuracy score or independent benchmark"
+}

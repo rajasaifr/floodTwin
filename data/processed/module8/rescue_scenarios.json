@@ -1,0 +1,472 @@
+{
+  "classification": "actual_geography_hypothetical_operational_inputs",
+  "facility_source": "data/processed/module2/critical_facilities_epsg32642.geojson",
+  "facility_sha256": "646696329ac63c763058366342e0fa8421ef2eba2bf61ad469ab73da0df4678d",
+  "city_marker_source": "data/module1/osm/C/extract.osm",
+  "location_warning": "Facility centroids/points and city marker are not verified vehicle entrances",
+  "demand_warning": "No actual incidents, staffing, casualties or population demand represented",
+  "scenarios": [
+    {
+      "id": "normal_conditions",
+      "classification": "hypothetical_operational_scenario",
+      "description": "Three hypothetical teams on normal road routing",
+      "routing_policy": "normal",
+      "planning_window_minutes": 30,
+      "locations": [
+        {
+          "osm_id": "n11434275884",
+          "name": "Qazi Hussain Ahmed Medical Complex",
+          "kind": "hospital",
+          "coordinate": [
+            71.9903827,
+            34.01395509999999
+          ]
+        },
+        {
+          "osm_id": "n4142371391",
+          "name": "Police",
+          "kind": "police",
+          "coordinate": [
+            71.9723778,
+            34.0137237
+          ]
+        },
+        {
+          "osm_id": "n4273483395",
+          "name": "DHQ Hospital Nowshera",
+          "kind": "hospital",
+          "coordinate": [
+            71.9753741,
+            34.01092069999999
+          ]
+        },
+        {
+          "osm_id": "n8280575221",
+          "name": "Hospital",
+          "kind": "hospital",
+          "coordinate": [
+            71.9881648,
+            34.0138313
+          ]
+        },
+        {
+          "osm_id": "w319127713",
+          "name": "تھانہ",
+          "kind": "police",
+          "coordinate": [
+            71.98625593662497,
+            34.00307794999999
+          ]
+        },
+        {
+          "osm_id": "w319129156",
+          "name": "CMH Nowshera",
+          "kind": "hospital",
+          "coordinate": [
+            71.9847103464896,
+            34.00158644999999
+          ]
+        },
+        {
+          "osm_id": "w319202593",
+          "name": "Govt. High School No-1 - Nowkhar",
+          "kind": "school",
+          "coordinate": [
+            71.9857524406727,
+            34.00590439999999
+          ]
+        },
+        {
+          "osm_id": "n90536341",
+          "name": "Nowshera city marker",
+          "kind": "city_marker_not_boundary",
+          "coordinate": [
+            71.981283,
+            34.0155606
+          ]
+        }
+      ],
+      "teams": [
+        {
+          "id": "team_med_qazi",
+          "start_location_id": "n11434275884",
+          "capacity_units": 2,
+          "capabilities": [
+            "medical"
+          ],
+          "available": true
+        },
+        {
+          "id": "team_general_police",
+          "start_location_id": "w319127713",
+          "capacity_units": 2,
+          "capabilities": [
+            "general"
+          ],
+          "available": true
+        },
+        {
+          "id": "team_multi_hospital",
+          "start_location_id": "n8280575221",
+          "capacity_units": 1,
+          "capabilities": [
+            "medical",
+            "general"
+          ],
+          "available": true
+        }
+      ],
+      "destinations": [
+        {
+          "id": "dhq_medical",
+          "location_id": "n4273483395",
+          "demand_units": 2,
+          "priority": 5,
+          "required_capability": "medical",
+          "max_response_minutes": 30
+        },
+        {
+          "id": "city_marker_general",
+          "location_id": "n90536341",
+          "demand_units": 2,
+          "priority": 4,
+          "required_capability": "general",
+          "max_response_minutes": 30
+        },
+        {
+          "id": "cmh_medical",
+          "location_id": "w319129156",
+          "demand_units": 1,
+          "priority": 4,
+          "required_capability": "medical",
+          "max_response_minutes": 30
+        },
+        {
+          "id": "school_general",
+          "location_id": "w319202593",
+          "demand_units": 1,
+          "priority": 3,
+          "required_capability": "general",
+          "max_response_minutes": 30
+        },
+        {
+          "id": "police_general",
+          "location_id": "n4142371391",
+          "demand_units": 1,
+          "priority": 2,
+          "required_capability": "general",
+          "max_response_minutes": 30
+        }
+      ],
+      "require_all_demand": false
+    },
+    {
+      "id": "flood_aware",
+      "classification": "hypothetical_operational_scenario",
+      "description": "Same hypothetical teams/demand on cautious model-exposure routing",
+      "routing_policy": "cautious",
+      "planning_window_minutes": 30,
+      "locations": [
+        {
+          "osm_id": "n11434275884",
+          "name": "Qazi Hussain Ahmed Medical Complex",
+          "kind": "hospital",
+          "coordinate": [
+            71.9903827,
+            34.01395509999999
+          ]
+        },
+        {
+          "osm_id": "n4142371391",
+          "name": "Police",
+          "kind": "police",
+          "coordinate": [
+            71.9723778,
+            34.0137237
+          ]
+        },
+        {
+          "osm_id": "n4273483395",
+          "name": "DHQ Hospital Nowshera",
+          "kind": "hospital",
+          "coordinate": [
+            71.9753741,
+            34.01092069999999
+          ]
+        },
+        {
+          "osm_id": "n8280575221",
+          "name": "Hospital",
+          "kind": "hospital",
+          "coordinate": [
+            71.9881648,
+            34.0138313
+          ]
+        },
+        {
+          "osm_id": "w319127713",
+          "name": "تھانہ",
+          "kind": "police",
+          "coordinate": [
+            71.98625593662497,
+            34.00307794999999
+          ]
+        },
+        {
+          "osm_id": "w319129156",
+          "name": "CMH Nowshera",
+          "kind": "hospital",
+          "coordinate": [
+            71.9847103464896,
+            34.00158644999999
+          ]
+        },
+        {
+          "osm_id": "w319202593",
+          "name": "Govt. High School No-1 - Nowkhar",
+          "kind": "school",
+          "coordinate": [
+            71.9857524406727,
+            34.00590439999999
+          ]
+        },
+        {
+          "osm_id": "n90536341",
+          "name": "Nowshera city marker",
+          "kind": "city_marker_not_boundary",
+          "coordinate": [
+            71.981283,
+            34.0155606
+          ]
+        }
+      ],
+      "teams": [
+        {
+          "id": "team_med_qazi",
+          "start_location_id": "n11434275884",
+          "capacity_units": 2,
+          "capabilities": [
+            "medical"
+          ],
+          "available": true
+        },
+        {
+          "id": "team_general_police",
+          "start_location_id": "w319127713",
+          "capacity_units": 2,
+          "capabilities": [
+            "general"
+          ],
+          "available": true
+        },
+        {
+          "id": "team_multi_hospital",
+          "start_location_id": "n8280575221",
+          "capacity_units": 1,
+          "capabilities": [
+            "medical",
+            "general"
+          ],
+          "available": true
+        }
+      ],
+      "destinations": [
+        {
+          "id": "dhq_medical",
+          "location_id": "n4273483395",
+          "demand_units": 2,
+          "priority": 5,
+          "required_capability": "medical",
+          "max_response_minutes": 30
+        },
+        {
+          "id": "city_marker_general",
+          "location_id": "n90536341",
+          "demand_units": 2,
+          "priority": 4,
+          "required_capability": "general",
+          "max_response_minutes": 30
+        },
+        {
+          "id": "cmh_medical",
+          "location_id": "w319129156",
+          "demand_units": 1,
+          "priority": 4,
+          "required_capability": "medical",
+          "max_response_minutes": 30
+        },
+        {
+          "id": "school_general",
+          "location_id": "w319202593",
+          "demand_units": 1,
+          "priority": 3,
+          "required_capability": "general",
+          "max_response_minutes": 30
+        },
+        {
+          "id": "police_general",
+          "location_id": "n4142371391",
+          "demand_units": 1,
+          "priority": 2,
+          "required_capability": "general",
+          "max_response_minutes": 30
+        }
+      ],
+      "require_all_demand": false
+    },
+    {
+      "id": "limited_resources",
+      "classification": "hypothetical_operational_scenario",
+      "description": "One hypothetical team unavailable and medical capacity reduced",
+      "routing_policy": "conservative",
+      "planning_window_minutes": 30,
+      "locations": [
+        {
+          "osm_id": "n11434275884",
+          "name": "Qazi Hussain Ahmed Medical Complex",
+          "kind": "hospital",
+          "coordinate": [
+            71.9903827,
+            34.01395509999999
+          ]
+        },
+        {
+          "osm_id": "n4142371391",
+          "name": "Police",
+          "kind": "police",
+          "coordinate": [
+            71.9723778,
+            34.0137237
+          ]
+        },
+        {
+          "osm_id": "n4273483395",
+          "name": "DHQ Hospital Nowshera",
+          "kind": "hospital",
+          "coordinate": [
+            71.9753741,
+            34.01092069999999
+          ]
+        },
+        {
+          "osm_id": "n8280575221",
+          "name": "Hospital",
+          "kind": "hospital",
+          "coordinate": [
+            71.9881648,
+            34.0138313
+          ]
+        },
+        {
+          "osm_id": "w319127713",
+          "name": "تھانہ",
+          "kind": "police",
+          "coordinate": [
+            71.98625593662497,
+            34.00307794999999
+          ]
+        },
+        {
+          "osm_id": "w319129156",
+          "name": "CMH Nowshera",
+          "kind": "hospital",
+          "coordinate": [
+            71.9847103464896,
+            34.00158644999999
+          ]
+        },
+        {
+          "osm_id": "w319202593",
+          "name": "Govt. High School No-1 - Nowkhar",
+          "kind": "school",
+          "coordinate": [
+            71.9857524406727,
+            34.00590439999999
+          ]
+        },
+        {
+          "osm_id": "n90536341",
+          "name": "Nowshera city marker",
+          "kind": "city_marker_not_boundary",
+          "coordinate": [
+            71.981283,
+            34.0155606
+          ]
+        }
+      ],
+      "teams": [
+        {
+          "id": "team_med_qazi",
+          "start_location_id": "n11434275884",
+          "capacity_units": 1,
+          "capabilities": [
+            "medical"
+          ],
+          "available": true
+        },
+        {
+          "id": "team_general_police",
+          "start_location_id": "w319127713",
+          "capacity_units": 2,
+          "capabilities": [
+            "general"
+          ],
+          "available": true
+        },
+        {
+          "id": "team_multi_hospital",
+          "start_location_id": "n8280575221",
+          "capacity_units": 1,
+          "capabilities": [
+            "medical",
+            "general"
+          ],
+          "available": false
+        }
+      ],
+      "destinations": [
+        {
+          "id": "dhq_medical",
+          "location_id": "n4273483395",
+          "demand_units": 2,
+          "priority": 5,
+          "required_capability": "medical",
+          "max_response_minutes": 30
+        },
+        {
+          "id": "city_marker_general",
+          "location_id": "n90536341",
+          "demand_units": 2,
+          "priority": 4,
+          "required_capability": "general",
+          "max_response_minutes": 30
+        },
+        {
+          "id": "cmh_medical",
+          "location_id": "w319129156",
+          "demand_units": 1,
+          "priority": 4,
+          "required_capability": "medical",
+          "max_response_minutes": 30
+        },
+        {
+          "id": "school_general",
+          "location_id": "w319202593",
+          "demand_units": 1,
+          "priority": 3,
+          "required_capability": "general",
+          "max_response_minutes": 30
+        },
+        {
+          "id": "police_general",
+          "location_id": "n4142371391",
+          "demand_units": 1,
+          "priority": 2,
+          "required_capability": "general",
+          "max_response_minutes": 30
+        }
+      ],
+      "require_all_demand": false
+    }
+  ]
+}

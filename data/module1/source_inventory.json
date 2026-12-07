@@ -1,0 +1,96 @@
+{
+  "generated_utc": "2026-10-19T11:46:26+00:00",
+  "available_public_sources": {
+    "UNOSAT": "https://unosat.org/products/4175",
+    "OSM_Geofabrik": "https://download.geofabrik.de/asia/pakistan.html",
+    "Copernicus_DEM_Earth_Engine": "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_DEM_GLO30_2024_1",
+    "Copernicus_DEM_AWS_COG": "https://registry.opendata.aws/copernicus-dem/",
+    "Sentinel_1_Earth_Engine": "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S1_GRD",
+    "ASF_Sentinel_1_metadata": "https://api.daac.asf.alaska.edu/services/search/param",
+    "FFD_archive": "https://ffd.pmd.gov.pk/bulletins/archive?year=2025&page=2",
+    "Open_Meteo_flood_API": "https://open-meteo.com/en/docs/flood-api"
+  },
+  "downloaded_successfully": {
+    "UNOSAT_SHP_zip": {
+      "local_file": "data/reference/unosat_4175/FL20250818PAK_SHP.zip",
+      "sha256": "573b1305f56ccf14480f3271940e5ca380beb15cc60760eb42cb94568d8bd1e1",
+      "bytes": 2656300,
+      "source": "https://unosat.org/static/unosat_filesystem/4175/FL20250818PAK_SHP.zip"
+    },
+    "OSM_current_extracts": {
+      "A": {
+        "url": "https://api.openstreetmap.org/api/0.6/map?bbox=71.823,34.008,71.877,34.053",
+        "downloaded_utc": "2026-10-19T11:31:08+00:00",
+        "bytes": 1362251,
+        "license": "ODbL; © OpenStreetMap contributors",
+        "local_file": "data/module1/osm/A/extract.osm"
+      },
+      "B": {
+        "url": "https://api.openstreetmap.org/api/0.6/map?bbox=71.925,34.008,71.979,34.053",
+        "downloaded_utc": "2026-10-19T11:35:19+00:00",
+        "bytes": 1415066,
+        "license": "ODbL; © OpenStreetMap contributors",
+        "local_file": "data/module1/osm/B/extract.osm"
+      },
+      "C": {
+        "url": "https://api.openstreetmap.org/api/0.6/map?bbox=71.938,34.0,71.992,34.045",
+        "downloaded_utc": "2026-10-19T11:38:46+00:00",
+        "bytes": 1607328,
+        "license": "ODbL; © OpenStreetMap contributors",
+        "local_file": "data/module1/osm/C/extract.osm"
+      }
+    },
+    "FFD_bulletin_PDFs": {
+      "dates": [
+        "2025-08-16",
+        "2025-08-17",
+        "2025-08-18",
+        "2025-08-19",
+        "2025-08-20",
+        "2025-08-21"
+      ],
+      "count": 6,
+      "local_directory": "data/reference/ffd_2025"
+    }
+  },
+  "metadata_or_remote_preview_checked": {
+    "DEM": {
+      "dataset": "Copernicus DEM GLO-30 Public COG (2021 release)",
+      "coverage_by_candidate": {
+        "A": 100.0,
+        "B": 100.0,
+        "C": 100.0
+      },
+      "raster_downloaded": false
+    },
+    "Sentinel_1": {
+      "scene_counts": {
+        "A": 4,
+        "B": 4,
+        "C": 4
+      },
+      "raster_downloaded": false
+    },
+    "Open_Meteo_GloFAS": {
+      "kind": "modeled daily discharge",
+      "query_url": "https://flood-api.open-meteo.com/v1/flood?latitude=34.03&longitude=71.96&daily=river_discharge&start_date=2025-08-16&end_date=2025-08-21"
+    }
+  },
+  "requires_account_access_for_future_work": {
+    "Earth_Engine": "An Earth Engine project/account may be required to request catalog pixels; public AWS COG and ASF metadata were used here."
+  },
+  "missing_or_unverified_inputs": [
+    "Observed water-level/stage hydrograph and rating curve at Nowshera",
+    "Continuous upstream and downstream hydraulic boundary time series",
+    "Surveyed channel bathymetry, embankments, drains and local datum control",
+    "Historic 2025 OSM snapshot or complete building/facility inventory",
+    "Verified computational domain beyond 5 km focus area",
+    "Exact Earth Engine COPERNICUS_DEM_GLO30_2024_1 raster not checked; public 2021-release GLO-30 COG preview used"
+  ],
+  "notes": [
+    "UNOSAT flood polygons are preliminary and not field validated.",
+    "Downloaded OSM features are current API data, not a 2025 historical snapshot.",
+    "DEM public COG checked by remote windows; no full tile retained.",
+    "Sentinel-1 scene metadata checked; no SAR imagery downloaded."
+  ]
+}

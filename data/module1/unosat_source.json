@@ -1,0 +1,146 @@
+{
+  "url": "https://unosat.org/static/unosat_filesystem/4175/FL20250818PAK_SHP.zip",
+  "product": "https://unosat.org/products/4175",
+  "downloaded_or_checked_utc": "2026-10-19T11:42:34+00:00",
+  "sha256": "573b1305f56ccf14480f3271940e5ca380beb15cc60760eb42cb94568d8bd1e1",
+  "bytes": 2656300,
+  "files": {
+    "HJ2B_20250816_AnalysisExtent_PK": {
+      "features": 1,
+      "crs": "EPSG:4326",
+      "area_km2": 1855.8094,
+      "bounds_epsg4326": [
+        71.43388007900006,
+        33.95279084500004,
+        72.12812282000004,
+        34.31535976100008
+      ],
+      "attributes": [
+        "SensorDate",
+        "Notes",
+        "Area_m2",
+        "GlobalID",
+        "EventCode",
+        "SHAPE_Leng",
+        "SHAPE_Area",
+        "Area_ha",
+        "Sensor_ID",
+        "StaffID",
+        "geometry"
+      ]
+    },
+    "HJ2B_20250816_FloodExtent_PK": {
+      "features": 1,
+      "crs": "EPSG:4326",
+      "area_km2": 56.2969,
+      "bounds_epsg4326": [
+        71.43463579000007,
+        34.005125845000066,
+        72.12600000000003,
+        34.31547991600007
+      ],
+      "attributes": [
+        "SHAPE_Leng",
+        "SHAPE_Area",
+        "Water_Clas",
+        "Sensor_ID",
+        "Sensor_Dat",
+        "Confidence",
+        "Field_Vali",
+        "Water_Stat",
+        "Notes",
+        "Area_m2",
+        "Area_ha",
+        "SenorID_ol",
+        "StaffID",
+        "EventCode",
+        "geometry"
+      ]
+    },
+    "HJ2B_20250816_WaterExtent_PK": {
+      "features": 1,
+      "crs": "EPSG:4326",
+      "area_km2": 82.9551,
+      "bounds_epsg4326": [
+        71.43463579000007,
+        34.005125845000066,
+        72.12762951800005,
+        34.31547991600007
+      ],
+      "attributes": [
+        "SHAPE_Leng",
+        "SHAPE_Area",
+        "Water_Clas",
+        "Sensor_ID",
+        "Sensor_Dat",
+        "Confidence",
+        "Field_Vali",
+        "Water_Stat",
+        "Notes",
+        "Area_m2",
+        "Area_ha",
+        "SenorID_ol",
+        "StaffID",
+        "EventCode",
+        "geometry"
+      ]
+    },
+    "S2_20250820_FloodExtent_PK": {
+      "features": 1,
+      "crs": "EPSG:4326",
+      "area_km2": 34.651,
+      "bounds_epsg4326": [
+        71.43344206300003,
+        34.00367705900004,
+        72.12649226100007,
+        34.31437141500004
+      ],
+      "attributes": [
+        "SHAPE_Leng",
+        "SHAPE_Area",
+        "Water_Clas",
+        "Sensor_ID",
+        "Sensor_Dat",
+        "Confidence",
+        "Field_Vali",
+        "Water_Stat",
+        "Notes",
+        "Area_m2",
+        "Area_ha",
+        "SenorID_ol",
+        "StaffID",
+        "EventCode",
+        "geometry"
+      ]
+    },
+    "S2_20250820_WaterExtent_PK": {
+      "features": 1,
+      "crs": "EPSG:4326",
+      "area_km2": 59.8909,
+      "bounds_epsg4326": [
+        71.43344206300003,
+        33.942865055000084,
+        72.12681336300005,
+        34.31437141500004
+      ],
+      "attributes": [
+        "SHAPE_Leng",
+        "SHAPE_Area",
+        "Water_Clas",
+        "Sensor_ID",
+        "Sensor_Dat",
+        "Confidence",
+        "Field_Vali",
+        "Water_Stat",
+        "Notes",
+        "Area_m2",
+        "Area_ha",
+        "SenorID_ol",
+        "StaffID",
+        "EventCode",
+        "geometry"
+      ]
+    }
+  },
+  "caveat": "Preliminary satellite interpretation; not field validated. FloodExtent differs from WaterExtent."
+}

@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "checks": {
+    "overview": true,
+    "map": true,
+    "satellite": true,
+    "radar": true,
+    "layerToggle": true,
+    "impact": true,
+    "route": true,
+    "policySelection": true,
+    "optimization": true,
+    "limitedResources": true,
+    "synthetic": true,
+    "timeline": true,
+    "playback": true,
+    "barrier": true,
+    "commander": true,
+    "chatEvidence": true,
+    "chatError": true,
+    "mobileMenu": true,
+    "mobileNavigation": true,
+    "pageErrors": [],
+    "failedApi": []
+  },
+  "runtime": "headless Microsoft Edge",
+  "chat": "mocked UI success and error"
+}

@@ -1,0 +1,21 @@
+{
+  "repository": "stratus-labs/radiance-sen1floods11-v1",
+  "revision": "abb11400995b05dc1045ee65ea3e7355a957fc87",
+  "checkpoint_filename": "best.pt",
+  "checkpoint_version": "corrected_v2_2026-09-06",
+  "checkpoint_sha256": "67db990f10d69126e9c1de800562504903c2043da6c3fc705cdad148829b7b3b",
+  "model_code_sha256": "199bedcc0d11651e8f6c91e4e96b7d41b46b9968efab3ae1a77ebffe541ba1fc",
+  "excluded_legacy_checkpoint": "legacy/v1_degenerate_best.pt",
+  "license": "CC-BY-4.0",
+  "architecture": "ViT-B/16 MAE encoder + four-stage upsampling head",
+  "input": "[B,2,224,224] VV,VH dB clipped [-60,20], z-scored",
+  "mean_db": [
+    -12.577,
+    -20.265
+  ],
+  "std_db": [
+    5.176,
+    5.87
+  ],
+  "output": "[B,1,224,224] logits; sigmoid gives uncalibrated scores"
+}

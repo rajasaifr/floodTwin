@@ -1,0 +1,179 @@
+{
+  "classification": "candidate_routes_not_verified_safe",
+  "pairs": [
+    {
+      "id": "qazi_to_dhq",
+      "origin": {
+        "osm_id": "n11434275884",
+        "name": "Qazi Hussain Ahmed Medical Complex",
+        "type": "hospital",
+        "coordinate": [
+          71.9903827,
+          34.01395509999999
+        ]
+      },
+      "destination": {
+        "osm_id": "n4273483395",
+        "name": "DHQ Hospital Nowshera",
+        "type": "hospital",
+        "coordinate": [
+          71.9753741,
+          34.01092069999999
+        ]
+      },
+      "origin_snap_m": 58.613,
+      "destination_snap_m": 50.312,
+      "policies": {
+        "normal": {
+          "reachable": true,
+          "distance_km": 3.710833,
+          "estimated_time_min": 6.07,
+          "potentially_exposed_km": 0.30444,
+          "near_detected_water_km": 0.37847,
+          "unknown_coverage_km": 0.0,
+          "distance_change_km": 0.0,
+          "changed_from_normal": false,
+          "reason": null
+        },
+        "cautious": {
+          "reachable": true,
+          "distance_km": 4.352594,
+          "estimated_time_min": 14.707,
+          "potentially_exposed_km": 0.0,
+          "near_detected_water_km": 0.051402,
+          "unknown_coverage_km": 0.0,
+          "distance_change_km": 0.641761,
+          "changed_from_normal": true,
+          "reason": null
+        },
+        "conservative": {
+          "reachable": true,
+          "distance_km": 4.352594,
+          "estimated_time_min": 14.707,
+          "potentially_exposed_km": 0.0,
+          "near_detected_water_km": 0.051402,
+          "unknown_coverage_km": 0.0,
+          "distance_change_km": 0.641761,
+          "changed_from_normal": true,
+          "reason": null
+        }
+      }
+    },
+    {
+      "id": "cmh_to_city_marker",
+      "origin": {
+        "osm_id": "w319129156",
+        "name": "CMH Nowshera",
+        "type": "hospital",
+        "coordinate": [
+          71.9847103464896,
+          34.00158644999999
+        ]
+      },
+      "destination": {
+        "osm_id": "n90536341",
+        "name": "Nowshera",
+        "type": "city_marker_not_settlement_footprint",
+        "coordinate": [
+          71.981283,
+          34.0155606
+        ]
+      },
+      "origin_snap_m": 59.287,
+      "destination_snap_m": 141.326,
+      "policies": {
+        "normal": {
+          "reachable": true,
+          "distance_km": 1.930728,
+          "estimated_time_min": 4.069,
+          "potentially_exposed_km": 0.133724,
+          "near_detected_water_km": 0.107792,
+          "unknown_coverage_km": 0.0,
+          "distance_change_km": 0.0,
+          "changed_from_normal": false,
+          "reason": null
+        },
+        "cautious": {
+          "reachable": true,
+          "distance_km": 1.930728,
+          "estimated_time_min": 4.069,
+          "potentially_exposed_km": 0.133724,
+          "near_detected_water_km": 0.107792,
+          "unknown_coverage_km": 0.0,
+          "distance_change_km": 0.0,
+          "changed_from_normal": false,
+          "reason": null
+        },
+        "conservative": {
+          "reachable": false,
+          "distance_km": null,
+          "estimated_time_min": null,
+          "potentially_exposed_km": null,
+          "near_detected_water_km": null,
+          "unknown_coverage_km": null,
+          "distance_change_km": null,
+          "changed_from_normal": null,
+          "reason": "No directed path under this routing policy"
+        }
+      }
+    },
+    {
+      "id": "hospital_to_police",
+      "origin": {
+        "osm_id": "n8280575221",
+        "name": "Hospital",
+        "type": "hospital",
+        "coordinate": [
+          71.9881648,
+          34.0138313
+        ]
+      },
+      "destination": {
+        "osm_id": "n4142371391",
+        "name": "Police",
+        "type": "police",
+        "coordinate": [
+          71.9723778,
+          34.0137237
+        ]
+      },
+      "origin_snap_m": 55.33,
+      "destination_snap_m": 3.254,
+      "policies": {
+        "normal": {
+          "reachable": true,
+          "distance_km": 4.41694,
+          "estimated_time_min": 7.911,
+          "potentially_exposed_km": 0.30444,
+          "near_detected_water_km": 0.37847,
+          "unknown_coverage_km": 0.0,
+          "distance_change_km": 0.0,
+          "changed_from_normal": false,
+          "reason": null
+        },
+        "cautious": {
+          "reachable": true,
+          "distance_km": 4.728943,
+          "estimated_time_min": 15.757,
+          "potentially_exposed_km": 0.0,
+          "near_detected_water_km": 0.051402,
+          "unknown_coverage_km": 0.0,
+          "distance_change_km": 0.312003,
+          "changed_from_normal": true,
+          "reason": null
+        },
+        "conservative": {
+          "reachable": true,
+          "distance_km": 4.728943,
+          "estimated_time_min": 15.757,
+          "potentially_exposed_km": 0.0,
+          "near_detected_water_km": 0.051402,
+          "unknown_coverage_km": 0.0,
+          "distance_change_km": 0.312003,
+          "changed_from_normal": true,
+          "reason": null
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "classification": "audit_of_recorded_live_and_mocked_tests",
+  "live_tool_roundtrips": 9,
+  "forced_tool_roundtrips": 8,
+  "natural_tool_selection_samples": 1,
+  "multi_turn_recorded": true,
+  "offline_adversarial_cases_passed": 25,
+  "verified_road_intersection_km": 0.475133,
+  "model": "gemini-3.5-flash-lite",
+  "api_calls_in_this_evaluation": 0,
+  "limitation": "Recorded successes do not prove unrestricted natural-language factuality or all-tool selection accuracy."
+}

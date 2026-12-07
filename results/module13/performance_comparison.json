@@ -1,0 +1,12 @@
+{
+  "classification": "single_run_local_browser_comparison",
+  "module12_old_layer_request_metric_ms": 7991.692,
+  "module13_development_rendered_map_ms": 6956.089,
+  "module13_production_rendered_map_ms": 1307.477,
+  "direct_speedup_claim_supported": false,
+  "reason": "Module 12 checked requested layers but its screenshot had a blank canvas; Module 13 requires visible rendered features. The end points differ.",
+  "caution": "Each new timing is one local run; caching, tiles, server state and hardware affect elapsed time.",
+  "module12_initial_js_kb": 1625.77,
+  "module13_initial_shell_js_kb": 185.88,
+  "initial_js_size_reduction_percent": 88.57
+}

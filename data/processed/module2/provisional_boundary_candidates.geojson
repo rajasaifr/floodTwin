@@ -1,0 +1,45 @@
+{
+  "type": "FeatureCollection",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "EPSG:4326"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "role": "possible_upstream_inflow",
+        "status": "provisional_map_derived",
+        "is_gauge": false,
+        "has_observed_hydrograph": false,
+        "note": "OSM centerline/domain-edge intersection; hydraulic suitability and flow direction require verification"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.895,
+          34.04187660166249
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "role": "possible_downstream_water_level",
+        "status": "provisional_map_derived",
+        "is_gauge": false,
+        "has_observed_hydrograph": false,
+        "note": "OSM centerline/domain-edge intersection; hydraulic suitability and flow direction require verification"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.03,
+          34.0246542
+        ]
+      }
+    }
+  ]
+}

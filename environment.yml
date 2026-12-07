@@ -1,0 +1,36 @@
+name: floodtwin
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - scipy
+  - matplotlib
+  - xarray
+  - netcdf4
+  - rasterio
+  - rioxarray
+  - geopandas
+  - shapely
+  - pyproj
+  - pytorch
+  - torchvision
+  - huggingface_hub
+  - osmnx
+  - networkx
+  # OR-Tools has no conda-forge win-64 build; use Google's official wheel.
+  - pip
+  - fastapi
+  - uvicorn
+  - openai
+  - pydantic
+  - requests
+  - pytest
+  - httpx
+  - python-dotenv
+  - pip:
+      - ortools==9.15.6755
+      - google-genai==2.32.0
+      - pypdf==6.21.1
+      - timm==1.0.30

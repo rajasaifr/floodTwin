@@ -1,0 +1,33 @@
+{
+  "classification": "unforced_geographic_template_not_a_simulation",
+  "created_utc": "2026-10-19T12:26:26+00:00",
+  "model_id": "nowshera_provisional_60m",
+  "crs": "EPSG:32642",
+  "grid_resolution_m": 60,
+  "grid_comparison": {
+    "30m": {
+      "mmax": 425,
+      "nmax": 309,
+      "grid_cells": 131325
+    },
+    "60m": {
+      "mmax": 213,
+      "nmax": 155,
+      "grid_cells": 33015
+    }
+  },
+  "grid_cells": 33015,
+  "active_cells": 31132,
+  "inactive_cells": 1883,
+  "boundary_cells": 0,
+  "elevation_source": "data/processed/module2/elevation_epsg32642_30m.tif",
+  "elevation_kind": "Copernicus GLO-30 2021 digital surface model",
+  "vertical_datum": "EGM2008 geoid heights (source); no channel bathymetry correction",
+  "roughness": "uniform Manning n=0.04 s/m^(1/3), uncalibrated assumption",
+  "boundaries": "provisional OSM centerline crossings saved in Module 2; no stage or discharge applied",
+  "dates": [
+    "2025-08-16T00:00:00Z",
+    "2025-08-22T00:00:00Z"
+  ],
+  "status": "BLOCKED: do not execute as a historical or exploratory flood run"
+}

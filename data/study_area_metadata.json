@@ -1,0 +1,42 @@
+{
+  "area_name": "Eastern Nowshera town and floodplain",
+  "candidate": "C",
+  "selected_utc": "2026-10-19T11:46:16+00:00",
+  "bbox_epsg4326_west_south_east_north": [
+    71.938,
+    34.0,
+    71.992,
+    34.045
+  ],
+  "area_km2_epsg32642": 24.9212,
+  "geojson_crs": "EPSG:4326",
+  "analysis_crs": "EPSG:32642",
+  "flood_event_dates": [
+    "2025-08-16",
+    "2025-08-20"
+  ],
+  "unosat_product": "https://unosat.org/products/4175",
+  "selection_score_0_to_5": 3.782,
+  "dataset_coverage": {
+    "unosat_flood_polygons": "Verified both dates",
+    "osm": "Current API extracts verified",
+    "copernicus_dem_glo30": "100% valid pixels in preview",
+    "sentinel1": "4 GRD scenes in 5–25 Aug 2025",
+    "ffd_river_discharge": "Daily 06:00 PST observations, 16–21 Aug 2025",
+    "river_water_level": "Unavailable"
+  },
+  "selection_reasons": [
+    "Documented UNOSAT flood overlap on both dates",
+    "Mapped road network, buildings and public facilities",
+    "Kabul River/floodplain, complete public DEM coverage and Sentinel-1 scene metadata"
+  ],
+  "known_data_limitations": [
+    "UNOSAT polygons preliminary and not field validated",
+    "OSM features are incompletely mapped and current, not 2025 snapshot",
+    "No observed water-level hydrograph or stage-discharge rating curve",
+    "GLO-30 is a ~30 m DSM and misses channels and embankments",
+    "This is a study focus area, not a verified SFINCS computational domain"
+  ],
+  "sfincs_boundary_considerations": "Define a larger computational domain with surveyed/derived upstream inflow and downstream water-level boundaries; do not use this 5 km focus box as a solver boundary without sensitivity tests.",
+  "metrics_file": "data/module1/candidate_metrics.csv"
+}

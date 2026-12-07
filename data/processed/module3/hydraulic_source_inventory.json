@@ -1,0 +1,103 @@
+{
+  "checked_utc": "2026-10-19T12:21:18+00:00",
+  "event_window_utc": [
+    "2025-08-16T00:00:00Z",
+    "2025-08-22T00:00:00Z"
+  ],
+  "sources": [
+    {
+      "name": "FFD Nowshera bulletin observations",
+      "url": "https://ffd.pmd.gov.pk/bulletins/archive?year=2025&page=2",
+      "method": "reported station discharge; six 06:00 PST observations",
+      "classification": "observed_daily_snapshots",
+      "coordinates": "station location not verified",
+      "temporal_resolution": "one bulletin value per day, 16-21 August 2025",
+      "units": "thousand cusecs; converted m3/s",
+      "vertical_datum": null,
+      "download_status": "cached in Module 1/2",
+      "usable_as_upstream_boundary": false
+    },
+    {
+      "name": "FFD detailed archive request",
+      "url": "https://ffd.pmd.gov.pk/contact-us",
+      "method": "agency request for discharge, stage, station datum and rating information",
+      "classification": "potential_observation",
+      "coordinates": "to be requested",
+      "temporal_resolution": "unknown",
+      "units": "to be confirmed",
+      "vertical_datum": null,
+      "download_status": "not obtained",
+      "usable_as_upstream_boundary": false
+    },
+    {
+      "name": "WAPDA river flow data",
+      "url": "https://wapda.gov.pk/river-flow-data/",
+      "method": "agency river monitoring/public portal",
+      "classification": "potential_observation",
+      "coordinates": "specific Kabul station not verified",
+      "temporal_resolution": "historical 2025 series not found publicly",
+      "units": "site dependent",
+      "vertical_datum": null,
+      "download_status": "no usable August 2025 series obtained",
+      "usable_as_upstream_boundary": false
+    },
+    {
+      "name": "Copernicus EWDS GloFAS historical",
+      "url": "https://ewds.climate.copernicus.eu/datasets/cems-glofas-historical?tab=overview",
+      "method": "LISFLOOD hydrological simulation forced by ERA5; gridded discharge",
+      "classification": "modeled",
+      "coordinates": "0.05-degree grid, location selection required",
+      "temporal_resolution": "daily, 2025 covered by dataset",
+      "units": "m3/s",
+      "vertical_datum": null,
+      "download_status": "catalog inspected; direct EWDS authenticated extract not obtained",
+      "usable_as_upstream_boundary": false
+    },
+    {
+      "name": "Open-Meteo GloFAS daily API",
+      "url": "https://flood-api.open-meteo.com/v1/flood?latitude=34.0418766%2C34.0246542&longitude=71.895%2C72.03&daily=river_discharge&start_date=2025-08-15&end_date=2025-08-22&timezone=GMT&cell_selection=nearest",
+      "method": "API-selected nearest GloFAS discharge grid point",
+      "classification": "modeled",
+      "coordinates": [
+        {
+          "requested_lon": 71.895,
+          "requested_lat": 34.0418766,
+          "returned_lon": 71.875015,
+          "returned_lat": 34.025
+        },
+        {
+          "requested_lon": 72.03,
+          "requested_lat": 34.0246542,
+          "returned_lon": 72.02501,
+          "returned_lat": 34.025
+        }
+      ],
+      "temporal_resolution": "daily, 15-22 August 2025 UTC",
+      "units": "m3/s",
+      "vertical_datum": null,
+      "download_status": "downloaded and cached",
+      "raw_sha256": "705c49982a630042eba3c9e8f18e84ae3033b352b5d211bf8aec0963cb00a677",
+      "usable_as_upstream_boundary": false,
+      "reason": "5 km grid selection and daily values do not resolve river section or event timing; no downstream stage"
+    },
+    {
+      "name": "GloFAS water levels",
+      "url": "https://confluence.ecmwf.int/spaces/CEMS/pages/315563119/6+FAQ+in+GloFAS",
+      "method": "not a GloFAS output",
+      "classification": "unavailable",
+      "coordinates": null,
+      "temporal_resolution": null,
+      "units": null,
+      "vertical_datum": null,
+      "download_status": "not available",
+      "usable_as_upstream_boundary": false
+    }
+  ],
+  "observed_stage_with_datum": "missing",
+  "rating_curve": "missing",
+  "continuous_upstream_discharge": "missing",
+  "downstream_stage": "missing",
+  "decision": "No scientifically defensible historical or exploratory river-flood run with present boundaries",
+  "modeled_csv": "data/processed/module3/glofas_modeled_daily_context.csv",
+  "raw_file": "data/raw/module3/open_meteo_glofas_20250815_20250822.json"
+}

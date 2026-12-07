@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "browser_runtime": "headless Microsoft Edge",
+  "sample_count_per_interaction": 1,
+  "timings_ms": {
+    "initial_dashboard_ms": 7991.692,
+    "raster_switch_ms": 123.962,
+    "route_interaction_ms": 217.477,
+    "scenario_switch_ms": 27.23,
+    "timeline_seek_ms": 15.276,
+    "playback_advance_ms": 1377.645,
+    "mock_chat_ui_ms": 74.393,
+    "mock_chat_error_ui_ms": 52.108,
+    "mobile_navigation_ms": 404.263
+  },
+  "page_errors": [],
+  "unexpected_api_failures": [],
+  "expected_mock_api_failure": "503 /commander/chat",
+  "limitations": "Single local browser sample. Chat time is mocked UI latency, not Gemini latency."
+}

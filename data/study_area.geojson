@@ -1,0 +1,48 @@
+{
+  "type": "FeatureCollection",
+  "name": "FloodTwin Nowshera dashboard focus area",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "EPSG:4326"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "candidate": "C",
+        "name": "Eastern Nowshera town and floodplain",
+        "role": "dashboard_focus_area",
+        "area_km2_epsg32642": 24.9212
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.992,
+              34.0
+            ],
+            [
+              71.992,
+              34.045
+            ],
+            [
+              71.938,
+              34.045
+            ],
+            [
+              71.938,
+              34.0
+            ],
+            [
+              71.992,
+              34.0
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

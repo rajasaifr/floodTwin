@@ -1,0 +1,99 @@
+{
+  "status": "PASS",
+  "base_url": "http://127.0.0.1:8000",
+  "browser": "headless Microsoft Edge",
+  "timings_ms": {
+    "initial_dashboard_ms": 1307.477,
+    "raster_switch_ms": 80.824,
+    "route_interaction_ms": 228.723,
+    "scenario_switch_ms": 27.61,
+    "mock_chat_ui_ms": 53.637,
+    "playback_advance_ms": 858.616
+  },
+  "api_latencies_ms": {
+    "/dashboard/layers/facilities": [
+      990.43
+    ],
+    "/dashboard/layers/satellite_water": [
+      990.627
+    ],
+    "/dashboard/layers/river": [
+      993.633
+    ],
+    "/routing/network": [
+      1143.398
+    ],
+    "/dashboard/layers/study_area": [
+      993.767
+    ],
+    "/dashboard/layers/roads": [
+      995.353
+    ],
+    "/dashboard/layers/unosat_20": [
+      34.893
+    ],
+    "/dashboard/rasters/satellite_mask/metadata": [
+      71.126
+    ],
+    "/dashboard/rasters/satellite_vv/metadata": [
+      73.008
+    ],
+    "/dashboard/rasters/satellite_vv.png": [
+      1.78
+    ],
+    "/dashboard/layers/exposed_buildings": [
+      13.173
+    ],
+    "/dashboard/layers/exposed_roads": [
+      13.356
+    ],
+    "/optimization/scenarios": [
+      12.409
+    ],
+    "/routing/route": [
+      131.98,
+      109.336
+    ],
+    "/routing/compare": [
+      132.722,
+      129.968
+    ],
+    "/optimization/results/normal_conditions": [
+      12.465
+    ],
+    "/optimization/results/limited_resources": [
+      8.975
+    ],
+    "/dashboard/layers/rescue_locations": [
+      6.241
+    ],
+    "/dashboard/synthetic/comparison": [
+      8.967
+    ],
+    "/dashboard/synthetic/status": [
+      63.767
+    ],
+    "/dashboard/synthetic/frames/smoke/0": [
+      70.338
+    ],
+    "/dashboard/synthetic/frames/smoke/1": [
+      29.414
+    ],
+    "/dashboard/synthetic/frames/difference/0": [
+      23.607
+    ],
+    "/dashboard/synthetic/frames/difference/6": [
+      21.247
+    ]
+  },
+  "guided_scenes": 7,
+  "mobile_navigation": true,
+  "real_map_layers": true,
+  "rendered_feature_count": 335,
+  "canvas_height_px": 538,
+  "synthetic_separate": true,
+  "offline_basemap_fallback": true,
+  "chat": "mocked success, multi-turn continuity, and outage; no live Gemini request",
+  "page_errors": [],
+  "unexpected_failed_api": []
+}

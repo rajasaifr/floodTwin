@@ -1,0 +1,124 @@
+{
+  "status": "PASS",
+  "classification": "candidate_routes_not_verified_safe",
+  "graph_load_s": 0.9867,
+  "nodes": 7733,
+  "directed_edges": 15882,
+  "pairs": [
+    {
+      "pair_id": "qazi_to_dhq",
+      "origin_osm_id": "n11434275884",
+      "destination_osm_id": "n4273483395",
+      "routes": {
+        "normal": {
+          "reachable": true,
+          "distance_km": 3.710833,
+          "estimated_time_min": 6.07,
+          "potentially_exposed_km": 0.30444,
+          "near_detected_water_km": 0.37847,
+          "unknown_coverage_km": 0.0,
+          "reason": null,
+          "measured_compute_ms": 31.364
+        },
+        "cautious": {
+          "reachable": true,
+          "distance_km": 4.352594,
+          "estimated_time_min": 14.707,
+          "potentially_exposed_km": 0.0,
+          "near_detected_water_km": 0.051402,
+          "unknown_coverage_km": 0.0,
+          "reason": null,
+          "measured_compute_ms": 32.702
+        },
+        "conservative": {
+          "reachable": true,
+          "distance_km": 4.352594,
+          "estimated_time_min": 14.707,
+          "potentially_exposed_km": 0.0,
+          "near_detected_water_km": 0.051402,
+          "unknown_coverage_km": 0.0,
+          "reason": null,
+          "measured_compute_ms": 30.568
+        }
+      }
+    },
+    {
+      "pair_id": "cmh_to_city_marker",
+      "origin_osm_id": "w319129156",
+      "destination_osm_id": "n90536341",
+      "routes": {
+        "normal": {
+          "reachable": true,
+          "distance_km": 1.930728,
+          "estimated_time_min": 4.069,
+          "potentially_exposed_km": 0.133724,
+          "near_detected_water_km": 0.107792,
+          "unknown_coverage_km": 0.0,
+          "reason": null,
+          "measured_compute_ms": 29.462
+        },
+        "cautious": {
+          "reachable": true,
+          "distance_km": 1.930728,
+          "estimated_time_min": 4.069,
+          "potentially_exposed_km": 0.133724,
+          "near_detected_water_km": 0.107792,
+          "unknown_coverage_km": 0.0,
+          "reason": null,
+          "measured_compute_ms": 39.566
+        },
+        "conservative": {
+          "reachable": false,
+          "distance_km": null,
+          "estimated_time_min": null,
+          "potentially_exposed_km": null,
+          "near_detected_water_km": null,
+          "unknown_coverage_km": null,
+          "reason": "No directed path under this routing policy",
+          "measured_compute_ms": 38.031
+        }
+      }
+    },
+    {
+      "pair_id": "hospital_to_police",
+      "origin_osm_id": "n8280575221",
+      "destination_osm_id": "n4142371391",
+      "routes": {
+        "normal": {
+          "reachable": true,
+          "distance_km": 4.41694,
+          "estimated_time_min": 7.911,
+          "potentially_exposed_km": 0.30444,
+          "near_detected_water_km": 0.37847,
+          "unknown_coverage_km": 0.0,
+          "reason": null,
+          "measured_compute_ms": 30.707
+        },
+        "cautious": {
+          "reachable": true,
+          "distance_km": 4.728943,
+          "estimated_time_min": 15.757,
+          "potentially_exposed_km": 0.0,
+          "near_detected_water_km": 0.051402,
+          "unknown_coverage_km": 0.0,
+          "reason": null,
+          "measured_compute_ms": 32.035
+        },
+        "conservative": {
+          "reachable": true,
+          "distance_km": 4.728943,
+          "estimated_time_min": 15.757,
+          "potentially_exposed_km": 0.0,
+          "near_detected_water_km": 0.051402,
+          "unknown_coverage_km": 0.0,
+          "reason": null,
+          "measured_compute_ms": 31.056
+        }
+      }
+    }
+  ],
+  "cautious_alternative_count": 3,
+  "alternative_compute_ms": 151.001,
+  "diversity_rule": "shared directed-edge length / shorter route length <= 0.80; candidate <= 1.8x shortest distance",
+  "warning": "Potential exposure comes from exploratory satellite-model water; speed and passability are unverified"
+}

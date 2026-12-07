@@ -1,0 +1,48 @@
+{
+  "type": "FeatureCollection",
+  "name": "Provisional SFINCS computational domain",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "EPSG:4326"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Nowshera Kabul River corridor",
+        "status": "provisional",
+        "purpose": "hydraulic feasibility screening only",
+        "not_a_final_model_grid": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              72.03,
+              33.99
+            ],
+            [
+              72.03,
+              34.07
+            ],
+            [
+              71.895,
+              34.07
+            ],
+            [
+              71.895,
+              33.99
+            ],
+            [
+              72.03,
+              33.99
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

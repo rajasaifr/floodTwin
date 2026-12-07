@@ -1,0 +1,61 @@
+{
+  "source": "https://unosat.org/products/4175",
+  "sensor": "Sentinel-2",
+  "reference_date": "2025-08-20",
+  "optical_acquisition_utc": "2025-08-20T08:35:00Z",
+  "radar_acquisition_utc": "2025-08-20T13:13:30Z",
+  "temporal_offset_minutes_approx": 278.5,
+  "crs": "EPSG:32642",
+  "grid_shape": [
+    515,
+    515
+  ],
+  "analysis_coverage_status": "No 20 August analysis-extent GIS layer in UNOSAT package",
+  "evaluation_status": "BLOCKED: negative reference pixels and same-time flood state unverified",
+  "layers": {
+    "flood": {
+      "source_file": "S2_20250820_FloodExtent_PK.shp",
+      "attributes": {
+        "SHAPE_Leng": "16.1409908297",
+        "SHAPE_Area": "0.00338368923114",
+        "Water_Clas": "Flood Water",
+        "Sensor_ID": "Sentinel-2",
+        "Sensor_Dat": "2025-08-20 00:00:00",
+        "Confidence": "To be evaluated",
+        "Field_Vali": "Not yet field validated",
+        "Water_Stat": "New Water / Water Increase",
+        "Notes": null,
+        "Area_m2": "34624300.0",
+        "Area_ha": "3462.43",
+        "SenorID_ol": null,
+        "StaffID": "SS",
+        "EventCode": "FL20250818PAK"
+      },
+      "local_file": "data/processed/module5/reference_flood.tif",
+      "positive_pixels": 23261,
+      "positive_area_m2": 2326100
+    },
+    "water": {
+      "source_file": "S2_20250820_WaterExtent_PK.shp",
+      "attributes": {
+        "SHAPE_Leng": "18.4238243746",
+        "SHAPE_Area": "0.00584763278977",
+        "Water_Clas": "Flood Water",
+        "Sensor_ID": "Sentinel-2",
+        "Sensor_Dat": "2025-08-20 00:00:00",
+        "Confidence": "To be evaluated",
+        "Field_Vali": "Not yet field validated",
+        "Water_Stat": "New Water / Water Increase",
+        "Notes": null,
+        "Area_m2": "59843600.0",
+        "Area_ha": "5984.36",
+        "SenorID_ol": null,
+        "StaffID": "SS",
+        "EventCode": "FL20250818PAK"
+      },
+      "local_file": "data/processed/module5/reference_water.tif",
+      "positive_pixels": 37445,
+      "positive_area_m2": 3744500
+    }
+  }
+}

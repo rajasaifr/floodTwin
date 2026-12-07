@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "exposed_facilities",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::32642" } },
+"features": [
+
+]
+}

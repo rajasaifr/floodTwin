@@ -1,0 +1,61 @@
+{
+  "status": "PASS",
+  "module": 13,
+  "classification": "local_hackathon_research_demo",
+  "checks": {
+    "production_frontend_and_worker": "PASS",
+    "backend_api": "PASS",
+    "guided_demo": "PASS",
+    "mobile_and_browser": "PASS",
+    "synthetic_separation": "PASS",
+    "secret_scan": "PASS",
+    "performance_records": "PASS",
+    "module12_regression": "PASS"
+  },
+  "api_status_codes": {
+    "/": 200,
+    "/health": 200,
+    "/dashboard/layers/study_area": 200,
+    "/dashboard/layers/satellite_water": 200,
+    "/dashboard/synthetic/frames/difference/0": 200,
+    "/dashboard/synthetic/comparison": 200,
+    "/impact/summary": 200,
+    "/routing/status": 200,
+    "/optimization/results/limited_resources": 200,
+    "/commander/status": 200
+  },
+  "browser_timings_ms": {
+    "initial_dashboard_ms": 1307.477,
+    "raster_switch_ms": 80.824,
+    "route_interaction_ms": 228.723,
+    "scenario_switch_ms": 27.61,
+    "mock_chat_ui_ms": 53.637,
+    "playback_advance_ms": 858.616
+  },
+  "browser_api_requests_measured": 26,
+  "browser_api_latency_median_ms": 67.052,
+  "performance_comparison": {
+    "classification": "single_run_local_browser_comparison",
+    "module12_old_layer_request_metric_ms": 7991.692,
+    "module13_development_rendered_map_ms": 6956.089,
+    "module13_production_rendered_map_ms": 1307.477,
+    "direct_speedup_claim_supported": false,
+    "reason": "Module 12 checked requested layers but its screenshot had a blank canvas; Module 13 requires visible rendered features. The end points differ.",
+    "caution": "Each new timing is one local run; caching, tiles, server state and hardware affect elapsed time.",
+    "module12_initial_js_kb": 1625.77,
+    "module13_initial_shell_js_kb": 185.88,
+    "initial_js_size_reduction_percent": 88.57
+  },
+  "screenshot_files": {
+    "mobile.png": 152745,
+    "overview.png": 416660,
+    "routing.png": 452249,
+    "synthetic.png": 263385
+  },
+  "blocked": [
+    "Historical Nowshera SFINCS reconstruction",
+    "Local satellite accuracy metrics",
+    "Verified road passability or actual rescue outcomes"
+  ],
+  "public_deployment": "NOT_PERFORMED_requires_explicit_user_approval"
+}

@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "classification": "exploratory_pretrained_satellite_detection_RTC_domain_shift",
+  "source_scene": "S1A_IW_GRDH_1SDV_20250820T131318_20250820T131343_060620_078A87_rtc",
+  "satellite_acquisition_utc": "2025-08-20T13:13:30.595668Z",
+  "unosat_acquisition_utc": "2025-08-20T08:35:00Z",
+  "recorded_inference_device": "cuda",
+  "recorded_inference_seconds": 1.3654187000065576,
+  "model_revision": "abb11400995b05dc1045ee65ea3e7355a957fc87",
+  "checkpoint_sha256": "67db990f10d69126e9c1de800562504903c2043da6c3fc705cdad148829b7b3b",
+  "measurements": {
+    "valid_pixels": 249210,
+    "detected_pixels": 20851,
+    "detected_area_m2": 2085100.0,
+    "positive_unosat_overlap_m2": 777800.0,
+    "grid_shape": [
+      515,
+      515
+    ],
+    "pixel_area_m2": 100.0,
+    "crs": "EPSG:32642",
+    "threshold": 0.25
+  },
+  "reference_flood_area_m2": 2326100,
+  "local_accuracy_metrics": "BLOCKED: no matching confirmed-dry UNOSAT analysis coverage and acquisition times differ",
+  "iou": null,
+  "precision": null,
+  "recall": null,
+  "f1": null,
+  "warning": "Detected area can include permanent water; RTC gamma0 differs from the model training domain"
+}

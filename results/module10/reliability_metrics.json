@@ -1,0 +1,14 @@
+{
+  "module": 10,
+  "evaluation_scope": "offline_deterministic_safeguards_only",
+  "adversarial_cases": 25,
+  "adversarial_passed": 25,
+  "adversarial_failed": 0,
+  "offline_pass_rate": 1.0,
+  "live_model_quality": null,
+  "limitations": [
+    "Mocked cases cannot establish real Gemini tool-selection reliability",
+    "No local satellite accuracy or real road-passability truth",
+    "Natural-language factuality is not perfectly decidable by these checks"
+  ]
+}

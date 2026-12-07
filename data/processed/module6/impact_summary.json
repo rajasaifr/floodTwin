@@ -1,0 +1,67 @@
+{
+  "module": 6,
+  "classification": "exploratory_satellite_model_RTC_domain_shift",
+  "crs": "EPSG:32642",
+  "near_distance_m": 30.0,
+  "study_area_m2": 24921151.3,
+  "raster": {
+    "valid_pixels": 249210,
+    "detected_pixels": 20851,
+    "pixel_area_m2": 100.0,
+    "crs": "EPSG:32642",
+    "resolution_m": [
+      10.0,
+      10.0
+    ]
+  },
+  "detected_water_area_km2": 2.0851,
+  "inventory": {
+    "road_ways": 286,
+    "road_segments": 326,
+    "mapped_buildings": 26,
+    "mapped_facilities": 12,
+    "bridge_tagged_ways": 17,
+    "settlement_markers": 1
+  },
+  "roads_length_km_by_class": {
+    "intersecting_detected_water": 0.475133,
+    "near_detected_water": 0.626095,
+    "outside_detected_water": 82.111956,
+    "outside_observation": 0.14186
+  },
+  "buildings_by_class": {
+    "intersecting_detected_water": 1,
+    "outside_detected_water": 20,
+    "partial_observation": 4,
+    "near_detected_water": 1
+  },
+  "facilities_by_class": {
+    "outside_detected_water": 12
+  },
+  "facilities_by_amenity_and_class": {
+    "hospital": {
+      "outside_detected_water": 4
+    },
+    "police": {
+      "outside_detected_water": 3
+    },
+    "school": {
+      "outside_detected_water": 5
+    }
+  },
+  "building_intersected_area_m2": 0.234,
+  "source_paths": {
+    "flood_mask": "data/processed/module5/flood_mask.tif",
+    "infrastructure": "data/processed/module2",
+    "boundary": "data/study_area.geojson"
+  },
+  "osm_retrieved_utc": "2026-10-19T11:38:46+00:00",
+  "limitations": [
+    "Predicted water is exploratory Radiance output with RTC domain shift; not confirmed damage or safe-road status",
+    "Detected water may include permanent river water, not event-only inundation",
+    "Current OSM is not an August 2025 snapshot and mapped buildings are incomplete",
+    "Settlement markers do not represent settlement footprints or populations",
+    "Road lines have no surveyed width/elevation; bridge-tagged geometry is not a hydraulic or passability survey",
+    "No SFINCS synthetic depths used in these impact totals"
+  ]
+}

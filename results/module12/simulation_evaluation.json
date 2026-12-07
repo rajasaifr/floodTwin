@@ -1,0 +1,91 @@
+{
+  "status": "PASS",
+  "classification": "synthetic_technical_evaluation_only",
+  "reference_module4_job": "20b9aa1fc6134af881ada2384f3c6885",
+  "baseline_original": {
+    "runtime_reported_s": 0.1289999932050705,
+    "max_depth_m": 0.20005013048648834,
+    "map_time_steps": 7,
+    "active_cells": 228
+  },
+  "baseline_repeat": {
+    "wall_runtime_s": 0.5482,
+    "solver_revision": "$Rev: v2.4.0 Galibier Release",
+    "map_sha256": "f4472b6201555f1be8853eb0cd93379294e1a6918d5663d6884823299628e43c",
+    "reused_cached_run": true,
+    "runtime_reported_s": 0.14399999380111694,
+    "max_depth_m": 0.20005013048648834,
+    "map_time_steps": 7,
+    "active_cells": 228
+  },
+  "baseline_repeat_max_abs_depth_difference_m": 0.0,
+  "crest_sensitivity": [
+    {
+      "crest_m": 0.05,
+      "source": "module12_new_synthetic_run",
+      "barrier_wall_runtime_s": 0.2128,
+      "barrier_runtime_reported_s": 0.14900000393390656,
+      "flood_area_change_m2": 0.0,
+      "maximum_depth_increase_m": 0.010775618255138397,
+      "maximum_depth_decrease_m": 0.016239633783698082,
+      "increased_depth_area_m2": 21600.0,
+      "decreased_depth_area_m2": 36000.0,
+      "max_abs_difference_m": 0.016239633783698082,
+      "reused_cached_run": true
+    },
+    {
+      "crest_m": 0.1,
+      "source": "module12_new_synthetic_run",
+      "barrier_wall_runtime_s": 0.1963,
+      "barrier_runtime_reported_s": 0.1420000046491623,
+      "flood_area_change_m2": 0.0,
+      "maximum_depth_increase_m": 0.02352645993232727,
+      "maximum_depth_decrease_m": 0.03299381211400032,
+      "increased_depth_area_m2": 36000.0,
+      "decreased_depth_area_m2": 36000.0,
+      "max_abs_difference_m": 0.03299381211400032,
+      "reused_cached_run": true
+    },
+    {
+      "crest_m": 0.2,
+      "source": "module12_new_synthetic_run",
+      "barrier_wall_runtime_s": 0.2011,
+      "barrier_runtime_reported_s": 0.14499999582767487,
+      "flood_area_change_m2": 0.0,
+      "maximum_depth_increase_m": 0.02352645993232727,
+      "maximum_depth_decrease_m": 0.03299381211400032,
+      "increased_depth_area_m2": 36000.0,
+      "decreased_depth_area_m2": 36000.0,
+      "max_abs_difference_m": 0.03299381211400032,
+      "reused_cached_run": true
+    },
+    {
+      "crest_m": 0.35,
+      "source": "module4_saved",
+      "barrier_runtime_reported_s": 0.12800000607967377,
+      "flood_area_change_m2": 0.0,
+      "maximum_depth_increase_m": 0.02352645993232727,
+      "maximum_depth_decrease_m": 0.03299381211400032,
+      "increased_depth_area_m2": 36000.0,
+      "decreased_depth_area_m2": 36000.0,
+      "max_abs_difference_m": 0.03299381211400032
+    },
+    {
+      "crest_m": 0.5,
+      "source": "module12_new_synthetic_run",
+      "barrier_wall_runtime_s": 0.2081,
+      "barrier_runtime_reported_s": 0.14100000262260437,
+      "flood_area_change_m2": 0.0,
+      "maximum_depth_increase_m": 0.02352645993232727,
+      "maximum_depth_decrease_m": 0.03299381211400032,
+      "increased_depth_area_m2": 36000.0,
+      "decreased_depth_area_m2": 36000.0,
+      "max_abs_difference_m": 0.03299381211400032,
+      "reused_cached_run": true
+    }
+  ],
+  "flood_threshold_m": 0.05,
+  "change_tolerance_m": 0.01,
+  "mass_balance_closure": "BLOCKED: no complete volume and boundary-flux budget in saved NetCDF files",
+  "warning": "Artificial grid, bed, forcing, datum and year 2000 times; no historical Nowshera inference"
+}

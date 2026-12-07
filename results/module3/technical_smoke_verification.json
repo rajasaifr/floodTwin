@@ -1,0 +1,29 @@
+{
+  "run_id": "4b40516aba75431a8d032ce7d439259f",
+  "classification": "synthetic_technical_test_only",
+  "model_id": "technical_smoke_synthetic",
+  "solver_revision": "$Rev: v2.4.0 Galibier Release",
+  "solver_exit_code": 0,
+  "solver_runtime_seconds": 0.12300000339746475,
+  "grid_cells": 240,
+  "active_cells": 228,
+  "waterlevel_boundary_cells": 12,
+  "map_time_steps": 7,
+  "history_time_steps": 13,
+  "maximum_synthetic_depth_m": 0.20005013048648834,
+  "map_sha256": "5001e5c6a5bfd93a3701b3fd41ebea82bcd08af135c58c2e64a782b4045b0318",
+  "checks": {
+    "input_files": "PASS",
+    "solver_exit": "PASS",
+    "waterlevel_input_read": "PASS",
+    "discharge_input_read": "PASS",
+    "complete_time_coverage": "PASS",
+    "netcdf_map": "PASS",
+    "netcdf_history": "PASS",
+    "mask_cells": "PASS",
+    "numeric_stability": "PASS",
+    "conservation_closure": "BLOCKED: no complete flux/volume budget output configured"
+  },
+  "disclaimer": "Artificial bed, discharge, water level and year 2000 time. No historical or forecast flood result.",
+  "run_directory": "results/module3/runs/4b40516aba75431a8d032ce7d439259f"
+}

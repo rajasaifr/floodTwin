@@ -1,0 +1,56 @@
+{
+  "checked_utc": "2026-10-19T11:34:25+00:00",
+  "ffd_observations": {
+    "archive": "https://ffd.pmd.gov.pk/bulletins/archive?year=2025&page=2",
+    "station": "Kabul River at Nowshera",
+    "dates": [
+      "2025-08-16",
+      "2025-08-17",
+      "2025-08-18",
+      "2025-08-19",
+      "2025-08-20",
+      "2025-08-21"
+    ],
+    "time": "06:00 Pakistan Standard Time",
+    "units_original": "thousands of cusecs",
+    "csv": "ffd_nowshera_observations.csv",
+    "count": 6,
+    "limitation": "Daily observations only; exact gauge coordinates, stage, rating curve and downstream stage not provided."
+  },
+  "open_meteo_glofas": {
+    "query_url": "https://flood-api.open-meteo.com/v1/flood?latitude=34.03&longitude=71.96&daily=river_discharge&start_date=2025-08-16&end_date=2025-08-21",
+    "kind": "modeled daily river discharge",
+    "response": {
+      "latitude": 34.025,
+      "longitude": 71.975006,
+      "generationtime_ms": 0.13625621795654297,
+      "utc_offset_seconds": 0,
+      "timezone": "GMT",
+      "timezone_abbreviation": "GMT",
+      "elevation": 288.0,
+      "daily_units": {
+        "time": "iso8601",
+        "river_discharge": "m³/s"
+      },
+      "daily": {
+        "time": [
+          "2025-08-16",
+          "2025-08-17",
+          "2025-08-18",
+          "2025-08-19",
+          "2025-08-20",
+          "2025-08-21"
+        ],
+        "river_discharge": [
+          915.22,
+          989.83,
+          1100.54,
+          1173.9,
+          1108.18,
+          1077.95
+        ]
+      }
+    }
+  },
+  "warning": "Discharge cannot be used as a water-level boundary without a rating curve or hydraulic conversion."
+}

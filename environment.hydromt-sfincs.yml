@@ -1,0 +1,9 @@
+# HydroMT-SFINCS 1.2.2 declares hydromt >=0.10.1,<1.0.
+# SFINCS itself is a separate executable/container.
+name: hydromt-sfincs
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - hydromt>=0.10.1,<1.0
+  - hydromt_sfincs=1.2.2

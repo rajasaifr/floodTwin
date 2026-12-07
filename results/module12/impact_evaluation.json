@@ -1,0 +1,44 @@
+{
+  "status": "PASS",
+  "classification": "exploratory_satellite_model_exposure",
+  "road_ways": 286,
+  "mapped_buildings": 26,
+  "mapped_facilities": 12,
+  "sensitivity": [
+    {
+      "score_threshold": 0.15,
+      "detected_pixels": 22728,
+      "detected_area_km2": 2.2728,
+      "direct_road_km_with_1mm_edge_buffer": 0.605199,
+      "direct_road_km_exact_polygon": 0.605174,
+      "pixel_edge_buffer_effect_m": 0.02483,
+      "intersecting_buildings": 1,
+      "intersecting_facilities": 0
+    },
+    {
+      "score_threshold": 0.25,
+      "detected_pixels": 20851,
+      "detected_area_km2": 2.0851,
+      "direct_road_km_with_1mm_edge_buffer": 0.475133,
+      "direct_road_km_exact_polygon": 0.475126,
+      "pixel_edge_buffer_effect_m": 0.00624,
+      "intersecting_buildings": 1,
+      "intersecting_facilities": 0
+    },
+    {
+      "score_threshold": 0.35,
+      "detected_pixels": 19128,
+      "detected_area_km2": 1.9128,
+      "direct_road_km_with_1mm_edge_buffer": 0.431239,
+      "direct_road_km_exact_polygon": 0.431231,
+      "pixel_edge_buffer_effect_m": 0.00742,
+      "intersecting_buildings": 0,
+      "intersecting_facilities": 0
+    }
+  ],
+  "original_module6_direct_road_km": 0.475133,
+  "original_module6_near_road_km": 0.626095,
+  "original_building_intersected_area_m2": 0.234,
+  "near_distance_m": 30.0,
+  "warning": "Thresholds are fixed sensitivity probes, not fitted to UNOSAT; OSM is incomplete and pixel edges are approximate"
+}

@@ -1,0 +1,35 @@
+{
+  "created_utc": "2026-10-19T12:04:36+00:00",
+  "status": "provisional",
+  "bbox_epsg4326": [
+    71.895,
+    33.99,
+    72.03,
+    34.07
+  ],
+  "area_km2_epsg32642": 110.7507,
+  "focus_area_km2_epsg32642": 24.9212,
+  "approximate_axis_margins": {
+    "west_m": 4049.3,
+    "south_m": 1222.5,
+    "east_m": 3543.9,
+    "north_m": 2876.8
+  },
+  "mapped_kabul_river_inside_km": 15.421,
+  "boundary_candidates_epsg4326": {
+    "upstream_west": [
+      71.895,
+      34.04187660166249
+    ],
+    "downstream_east": [
+      72.03,
+      34.0246542
+    ]
+  },
+  "source": "OpenStreetMap named Kabul River way and Module 1 focus area",
+  "limitations": [
+    "Rectangle is a screening candidate, not a hydraulically calibrated solver mask",
+    "OSM line is a mapped centerline, not surveyed channel or flow-direction proof",
+    "No stage time series or confirmed gauge datum at boundary crossings"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "weights": {
+    "historical_flood": 0.3,
+    "infrastructure": 0.25,
+    "sfincs_feasibility": 0.25,
+    "satellite_and_dem": 0.15,
+    "visual_potential": 0.05
+  },
+  "range": "0 to 5 for each component and total",
+  "historical_flood": "5 × (0.65 × max(Aug16,Aug20) flood km² / candidate maximum + 0.35 × Aug20 flood km² / candidate maximum)",
+  "infrastructure": "5 × (0.4 × road km / maximum + 0.3 × intersections / maximum + 0.2 × mapped hospitals+schools / maximum + 0.1 × bridges / maximum)",
+  "sfincs_feasibility": "3 when DEM 100%, OSM river in window, and FFD observations exist; 0 otherwise. Stage and wider domain unresolved for all.",
+  "satellite_and_dem": "5 when DEM 100% and at least two Sentinel-1 GRD scenes; 0 otherwise.",
+  "visual_potential": "5 × (0.7 × Aug16 flooded road km / maximum + 0.3 × mapped hospitals+schools / maximum)",
+  "building_exclusion": "OSM building mapping is too sparse to use as a reliable density signal.",
+  "selection_note": "Scores rank candidate focus areas, not flood forecast skill or SFINCS readiness."
+}
